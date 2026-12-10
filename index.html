@@ -345,7 +345,7 @@
 
         /* --- Global Announcement Bar --- */
         .promo-banner {
-            background: #7d6e53;
+            background: #b71c1c;
             /* Matches your 'badge' color for consistency */
             color: white;
             text-align: center;
@@ -825,7 +825,7 @@
 
         /* --- Timber-brown palette over the glass cards --- */
         .promo-banner {
-            background: linear-gradient(90deg, #43382c, #5d4c37 50%, #43382c);
+            background: linear-gradient(90deg, #8b1a1a, #c41e3a 50%, #8b1a1a);
             font-family: 'Inter', sans-serif;
         }
 
@@ -1060,7 +1060,7 @@
             }
 
             .promo-banner::before {
-                content: "SALE! 20% OFF ALL LUKE'S CHIPS \2022 FREE SHIPPING CANADA WIDE \2022 SALE! 20% OFF ALL LUKE'S CHIPS \2022 FREE SHIPPING CANADA WIDE \2022";
+                content: "CHRISTMAS SALE! 🎄 20% OFF ALL LUKE'S CHIPS - FREE SHIPPING CANADA WIDE ONLY • CHRISTMAS SALE! 🎄 20% OFF ALL LUKE'S CHIPS - FREE SHIPPING CANADA WIDE ONLY • ";
                 flex: 0 0 auto;
                 width: max-content;
                 font-family: 'Inter', sans-serif !important;
@@ -1259,6 +1259,30 @@
                 }
             }
         }
+
+        /* Christmas garland under navbar */
+        .glass-nav-wrapper { position: relative; z-index: 3; }
+        .nav-garland {
+            width: min(980px, calc(100% - 24px));
+            height: auto;
+            max-height: 110px;
+            object-fit: contain;
+            object-position: top center;
+            margin: -38px auto 0;
+            display: block;
+            pointer-events: none;
+            filter: drop-shadow(0 8px 14px rgba(45, 35, 20, 0.18));
+            position: relative;
+            z-index: 1;
+        }
+        @media (max-width: 900px) {
+            .nav-garland {
+                width: min(620px, calc(100% - 6px));
+                max-height: 72px;
+                margin: -22px auto 0;
+            }
+        }
+
     </style>
     <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
@@ -1267,7 +1291,7 @@
     <div class="blob blob-1"></div>
     <div class="blob blob-2"></div>
     <div class="promo-banner">
-        SALE! 20% OFF ALL LUKE'S CHIPS — <span>FREE SHIPPING CANADA WIDE ONLY</span>
+        CHRISTMAS SALE! 🎄 20% OFF ALL LUKE'S CHIPS - <span>FREE SHIPPING CANADA WIDE ONLY</span>
     </div>
 
     <header>
@@ -1302,6 +1326,7 @@
                 </script>
             </nav>
         </div>
+        <img src="christmas-garland-4swag-transparent.png" alt="" aria-hidden="true" class="nav-garland">
     </header>
 
     <section class="hero">
