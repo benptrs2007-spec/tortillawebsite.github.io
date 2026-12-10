@@ -1007,6 +1007,99 @@
         }
 
 
+        /* --- Desktop search field in the header --- */
+        .desk-search {
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            padding: 7px 13px;
+            background: rgba(255, 255, 255, 0.72);
+            border: 1px solid rgba(93, 76, 55, 0.22);
+            border-radius: 40px;
+            transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .desk-search:hover {
+            background: rgba(255, 255, 255, 0.9);
+        }
+
+        .desk-search:focus-within {
+            background: #ffffff;
+            border-color: rgba(138, 109, 69, 0.55);
+            box-shadow: 0 6px 18px rgba(67, 56, 44, 0.12);
+        }
+
+        .desk-search-icon {
+            width: 15px;
+            height: 15px;
+            flex: 0 0 15px;
+            color: #8d7d63;
+        }
+
+        .desk-search-input {
+            width: 132px;
+            border: 0;
+            background: transparent;
+            outline: none;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8rem;
+            color: #3a2f22;
+        }
+
+        .desk-search-input::placeholder {
+            color: #8d7d63;
+        }
+
+        .desk-search-input::-webkit-search-cancel-button {
+            cursor: pointer;
+        }
+
+        .desk-search-results {
+            display: none;
+            position: absolute;
+            top: calc(100% + 10px);
+            left: 0;
+            min-width: 240px;
+            max-height: 330px;
+            overflow: auto;
+            list-style: none;
+            margin: 0;
+            padding: 6px;
+            background: #faf6ec;
+            border: 1px solid rgba(163, 135, 94, 0.35);
+            border-radius: 14px;
+            box-shadow: 0 18px 40px rgba(67, 56, 44, 0.16);
+            z-index: 1200;
+        }
+
+        .desk-search.open .desk-search-results {
+            display: block;
+        }
+
+        .desk-search-results a {
+            display: block;
+            padding: 9px 12px;
+            border-radius: 9px;
+            color: #3a2f22;
+            text-decoration: none;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.86rem;
+            transition: background 0.18s ease;
+        }
+
+        .desk-search-results a:hover,
+        .desk-search-results a:focus {
+            background: rgba(163, 135, 94, 0.16);
+        }
+
+        .desk-search-empty {
+            padding: 10px 12px;
+            color: #7c6c54;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.84rem;
+        }
+
         /* ===== Mobile UI refresh (v3) — lives below 900px only ===== */
         /* New mobile-only parts stay hidden on desktop */
         .promo-mobile,
@@ -1221,6 +1314,11 @@
                 align-items: center !important;
                 margin: 0 !important;
                 z-index: 1002 !important;
+            }
+
+            /* Desktop search field gives way to the phone search icon */
+            .desk-search {
+                display: none !important;
             }
 
             /* No garland on phones, so the page starts higher up */
@@ -1523,7 +1621,17 @@
                     </li>
                     <li><a href="contact-us.html">Contact Us</a></li>
                 </ul>
-                <button class="mobile-search" type="button" aria-label="Search the site">
+                <div class="desk-search">
+                    <svg class="desk-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="M20 20l-3.6-3.6" />
+                    </svg>
+                    <input type="search" class="desk-search-input" placeholder="Search products"
+                        aria-label="Search products">
+                    <ul class="desk-search-results"></ul>
+                </div>
+                <button class="mobile-search" type="button" aria-label="Search the site"> type="button" aria-label="Search the site">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                         stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.6-3.6" /></svg>
                 </button>
@@ -1694,6 +1802,7 @@
                 ['Kale Chips', 'kale-chips.html', 'kale chips'],
                 ['Variety Box', 'variety-box.html', 'variety box gift sampler']
             ];
+            window.siteSearchPages = pages;
             function render(query) {
                 var q = (query || '').trim().toLowerCase();
                 var hits = pages.filter(function (page) {
@@ -1733,6 +1842,47 @@
                     document.body.classList.add('banner-dismissed');
                 });
             }
+        })();
+    </script>
+    <script>
+        (function () {
+            var wrap = document.querySelector('.desk-search');
+            if (!wrap) { return; }
+            var input = wrap.querySelector('.desk-search-input');
+            var list = wrap.querySelector('.desk-search-results');
+            var pages = window.siteSearchPages || [];
+            function render(query) {
+                var q = (query || '').trim().toLowerCase();
+                var hits = pages.filter(function (page) {
+                    return !q || page[0].toLowerCase().indexOf(q) > -1 || page[2].indexOf(q) > -1;
+                });
+                if (!hits.length) {
+                    list.innerHTML = '<li class="desk-search-empty">No match. Try "chips" or "tortillas".</li>';
+                    return;
+                }
+                list.innerHTML = hits.slice(0, 6).map(function (page) {
+                    return '<li><a href="' + page[1] + '">' + page[0] + '</a></li>';
+                }).join('');
+            }
+            function open() {
+                render(input.value);
+                wrap.classList.add('open');
+            }
+            function close() {
+                wrap.classList.remove('open');
+            }
+            input.addEventListener('focus', open);
+            input.addEventListener('input', open);
+            input.addEventListener('keydown', function (event) {
+                if (event.key === 'Escape') {
+                    input.value = '';
+                    close();
+                    input.blur();
+                }
+            });
+            document.addEventListener('click', function (event) {
+                if (!wrap.contains(event.target)) { close(); }
+            });
         })();
     </script>
 </body>
