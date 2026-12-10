@@ -1111,8 +1111,6 @@
         .promo-close,
         .mobile-search,
         .search-overlay,
-        .hero-badge,
-        .hero-badges,
         .slide-dots {
             display: none;
         }
@@ -1322,11 +1320,9 @@
                 border-radius: 22px !important;
             }
 
-            /* Decorations stay below the button row */
-            .nav-garland {
-                margin: 4px auto 0 !important;
-                max-height: 56px !important;
-                width: min(520px, calc(100% - 10px)) !important;
+            /* No garland on phones, so the page starts higher up */
+            header .nav-garland {
+                display: none !important;
             }
 
             /* --- Hero: badge, big headline, stacked photo card --- */
@@ -1337,7 +1333,7 @@
                 justify-content: flex-start !important;
                 gap: 16px !important;
                 min-height: 0 !important;
-                padding: 16px 18px 34px !important;
+                padding: 12px 18px 34px !important;
                 text-align: left !important;
             }
 
@@ -1352,31 +1348,7 @@
                 text-align: left !important;
             }
 
-            .hero-badge {
-                display: inline-flex !important;
-                align-items: center !important;
-                gap: 7px !important;
-                margin-bottom: 13px !important;
-                padding: 6px 14px 6px 10px !important;
-                background: rgba(255, 255, 255, 0.8) !important;
-                border: 1px solid rgba(93, 76, 55, 0.14) !important;
-                border-radius: 40px !important;
-                box-shadow: 0 1px 4px rgba(67, 56, 44, 0.06) !important;
-                font-family: 'Inter', sans-serif !important;
-                font-size: 0.68rem !important;
-                font-weight: 600 !important;
-                letter-spacing: 0.07em !important;
-                text-transform: uppercase !important;
-                color: #6f5f46 !important;
-            }
 
-            .hero-badge-dot {
-                display: inline-block !important;
-                width: 7px !important;
-                height: 7px !important;
-                border-radius: 50% !important;
-                background: var(--rustic-leaf, #6b7f59) !important;
-            }
 
             .hero h1 {
                 font-size: clamp(2rem, 9vw, 2.5rem) !important;
@@ -1441,45 +1413,8 @@
                 color: #33261a !important;
             }
 
-            .hero-badges {
-                display: flex !important;
-                flex-wrap: wrap !important;
-                gap: 8px !important;
-                list-style: none !important;
-                margin: 16px 0 0 !important;
-                padding: 0 !important;
-            }
 
-            .hero-badges li {
-                display: inline-flex !important;
-                align-items: center !important;
-                gap: 7px !important;
-                padding: 8px 14px !important;
-                background: #fffdf6 !important;
-                border: 1px solid rgba(93, 76, 55, 0.13) !important;
-                border-radius: 30px !important;
-                box-shadow: 0 1px 3px rgba(67, 56, 44, 0.05) !important;
-                font-family: 'Inter', sans-serif !important;
-                font-size: 0.78rem !important;
-                font-weight: 500 !important;
-                color: #4f4433 !important;
-            }
 
-            .hero-badges li::before {
-                content: "¹3" !important;
-                display: inline-flex !important;
-                align-items: center !important;
-                justify-content: center !important;
-                width: 16px !important;
-                height: 16px !important;
-                flex: 0 0 16px !important;
-                border-radius: 50% !important;
-                background: #e4edd9 !important;
-                color: #4c6f39 !important;
-                font-size: 0.66rem !important;
-                font-weight: 900 !important;
-                line-height: 1 !important;
-            }
 
             .hero .photo-container {
                 display: flex !important;
