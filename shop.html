@@ -1010,6 +1010,30 @@
                 }
             }
         }
+
+        /* Christmas garland under navbar */
+        .glass-nav-wrapper { position: relative; z-index: 3; }
+        .nav-garland {
+            width: min(980px, calc(100% - 24px));
+            height: auto;
+            max-height: 110px;
+            object-fit: contain;
+            object-position: top center;
+            margin: -18px auto 0;
+            display: block;
+            pointer-events: none;
+            filter: drop-shadow(0 8px 14px rgba(45, 35, 20, 0.18));
+            position: relative;
+            z-index: 1;
+        }
+        @media (max-width: 900px) {
+            .nav-garland {
+                width: min(620px, calc(100% - 6px));
+                max-height: 72px;
+                margin: -10px auto 0;
+            }
+        }
+
     </style>
     <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
@@ -1052,6 +1076,7 @@
                 </script>
             </nav>
         </div>
+        <img src="christmas-garland-4swag-transparent.png" alt="" aria-hidden="true" class="nav-garland">
     </header>
 
     <section class="shop-container">
