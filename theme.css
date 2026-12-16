@@ -1,0 +1,285 @@
+/* ===== Brighter cream theme =====
+   Keeps the same cream and rustic look, with lighter backgrounds,
+   warmer gold accents and more contrast on cards and buttons. */
+
+:root {
+    --bg-base: #fbf3e4;
+    --glass-bg: rgba(255, 253, 247, 0.82);
+    --glass-border: rgba(206, 170, 112, 0.42);
+    --accent-dark: #3a2a1b;
+    --text-main: #4a3b2c;
+    --rustic-timber: #3b2a19;
+    --rustic-bark: #6b4e2e;
+    --rustic-crust: #c9944a;
+    --rustic-wheat: #e3c48e;
+    --rustic-cream: #fff8ea;
+    --rustic-linen: #fffdf7;
+    --rustic-leaf: #7fa65e;
+}
+
+/* --- Lighter, sunlit cream background --- */
+body {
+    background-color: #fcf6e9 !important;
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.02'/%3E%3C/svg%3E"),
+        radial-gradient(1200px circle at 50% -80px, #fffefb 0%, #fef9ee 38%, #fbf1de 68%, #f6e6cb 100%) !important;
+    background-attachment: fixed !important;
+    color: var(--text-main) !important;
+}
+
+@media (max-width: 900px) {
+    body {
+        background-attachment: scroll !important;
+    }
+}
+
+.blob {
+    background: radial-gradient(circle, rgba(246, 186, 92, 0.20) 0%, rgba(246, 186, 92, 0) 70%) !important;
+}
+
+.blob-2 {
+    background: radial-gradient(circle, rgba(238, 150, 96, 0.16) 0%, rgba(238, 150, 96, 0) 70%) !important;
+}
+
+/* --- Brighter cards --- */
+.story-section > div,
+.spotlight-card,
+.contact-box,
+.product-card,
+.product-image-wrapper,
+.search-box,
+.map-container,
+.region-accordion {
+    background: rgba(255, 253, 247, 0.86) !important;
+    border-color: rgba(206, 170, 112, 0.42) !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 2px 6px rgba(130, 92, 45, 0.05), 0 14px 34px rgba(130, 92, 45, 0.10) !important;
+}
+
+.product-card:hover {
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 18px 40px rgba(140, 95, 40, 0.16) !important;
+}
+
+/* --- Sale banner: brighter red --- */
+.promo-banner {
+    background: linear-gradient(90deg, #b0192a, #e03a4f 50%, #b0192a) !important;
+}
+
+.promo-banner span {
+    color: #ffe9dc !important;
+}
+
+/* --- Headings and script accents --- */
+h1, h2, h3,
+.product-title,
+.page-title,
+.section-title,
+.shop-title,
+.contact-title,
+.region-header,
+.footer-column h3 {
+    color: var(--rustic-timber) !important;
+}
+
+.cursive {
+    color: #bf8226 !important;
+}
+
+.spotlight-text .spotlight-tag {
+    background: rgba(215, 160, 70, 0.16);
+    color: #8f5a1c;
+}
+
+/* --- Buttons: warm amber instead of dark brown --- */
+.btn,
+.btn-details,
+.btn-submit,
+.add-to-cart-form button[type="submit"],
+.search-btn,
+.hero .cta-group .btn {
+    background: linear-gradient(180deg, #b57a2b 0%, #9a6220 100%) !important;
+    border: 1px solid #85521a !important;
+    color: #fffdf7 !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 4px 10px rgba(150, 98, 32, 0.28) !important;
+}
+
+.btn:hover,
+.btn-details:hover,
+.btn-submit:hover,
+.add-to-cart-form button[type="submit"]:hover,
+.search-btn:hover,
+.hero .cta-group .btn:hover {
+    background: linear-gradient(180deg, #a36b22 0%, #845218 100%) !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 7px 16px rgba(140, 90, 28, 0.34) !important;
+}
+
+.btn-secondary,
+.hero .cta-group .btn-secondary {
+    background: #fffdf8 !important;
+    color: #7a4b1b !important;
+    border: 1px solid rgba(176, 122, 55, 0.55) !important;
+    box-shadow: 0 3px 10px rgba(150, 98, 32, 0.12) !important;
+}
+
+.btn-secondary:hover,
+.hero .cta-group .btn-secondary:hover {
+    background: #fff6e6 !important;
+    border-color: #a36b22 !important;
+}
+
+.badge {
+    background-color: var(--rustic-leaf) !important;
+    border-color: #5f8a42 !important;
+    box-shadow: 0 2px 8px rgba(95, 138, 66, 0.28) !important;
+}
+
+/* --- Prices, store accents and small details --- */
+.price {
+    color: #b06e1f !important;
+}
+
+.store-item {
+    background: rgba(255, 253, 247, 0.85) !important;
+    border: 1px solid rgba(206, 170, 112, 0.35) !important;
+}
+
+.store-item:hover {
+    background: #fffdf8 !important;
+    border-color: #c2872e !important;
+}
+
+.store-item.highlight {
+    background: rgba(242, 196, 110, 0.20) !important;
+    border-color: #c2872e !important;
+}
+
+.store-city,
+.store-phone {
+    color: #a86c28 !important;
+}
+
+.store-address {
+    color: #6f5d48 !important;
+}
+
+.distance-tag {
+    color: #b4782a !important;
+}
+
+.region-header::after {
+    color: #c2872e !important;
+}
+
+.region-accordion:hover {
+    border-color: rgba(194, 135, 46, 0.45) !important;
+}
+
+.search-container > p {
+    color: #8a7458 !important;
+}
+
+.search-box input {
+    color: #3f3020 !important;
+}
+
+.search-box input::placeholder {
+    color: #9a8467 !important;
+}
+
+/* --- Footer: warm lighter brown instead of dark walnut --- */
+footer {
+    background: linear-gradient(180deg, #8a6238 0%, #74502b 100%) !important;
+    border-top: 3px solid #e0b673 !important;
+    color: #fff7e8 !important;
+}
+
+footer,
+footer * {
+    color: #fff7e8;
+}
+
+.footer-column h3 {
+    color: #fff3dc !important;
+}
+
+.footer-column ul li a,
+.social-links a,
+footer p {
+    color: #f7e8cf !important;
+}
+
+.footer-column ul li a:hover,
+.social-links a:hover {
+    color: #ffffff !important;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 243, 220, 0.28) !important;
+    color: #efd9b8 !important;
+}
+
+/* --- Scrollbar --- */
+::-webkit-scrollbar-track {
+    background: #fdf8ee;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #d3a765;
+    border: 2px solid #fdf8ee;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #b4782a;
+}
+
+/* --- Desktop-only parts: full-width header bar and hero card --- */
+@media (min-width: 901px) {
+    header .glass-nav-wrapper {
+        background: rgba(255, 253, 248, 0.97) !important;
+        border-bottom-color: rgba(206, 170, 112, 0.5) !important;
+        box-shadow: 0 4px 18px rgba(140, 95, 40, 0.10) !important;
+    }
+
+    .hero-content {
+        background: rgba(255, 253, 247, 0.86) !important;
+        border: 1px solid rgba(206, 170, 112, 0.42) !important;
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 2px 6px rgba(130, 92, 45, 0.05), 0 14px 34px rgba(130, 92, 45, 0.10) !important;
+    }
+
+    header .nav-links a {
+        color: #3a2a1b !important;
+    }
+
+    header .nav-links a:hover {
+        color: #b4782a !important;
+    }
+
+    header .nav-links a::after {
+        background-color: #c2872e !important;
+    }
+
+    header .dropdown-menu {
+        background: #fffdf8 !important;
+        border-color: rgba(206, 170, 112, 0.5) !important;
+    }
+
+    header .dropdown-menu li a {
+        color: #4a3b2c !important;
+    }
+
+    header .dropdown-menu li a:hover {
+        color: #a86a20 !important;
+    }
+
+    header .desk-search {
+        background: #fffefa !important;
+        border-color: rgba(206, 170, 112, 0.45) !important;
+    }
+
+    header .desk-search-input {
+        color: #3f3020 !important;
+    }
+
+    header .desk-search-input::placeholder {
+        color: #9a8467 !important;
+    }
+}
