@@ -143,6 +143,13 @@
     .hero .frame,
     .photo-container .frame {
         max-width: clamp(550px, 44vw, 820px) !important;
+        border-radius: clamp(18px, 1.4vw, 26px) !important;
+        overflow: hidden !important;
+    }
+
+    .hero .frame img,
+    .photo-container .frame img {
+        border-radius: clamp(12px, 1vw, 18px) !important;
     }
 
     .story-section {
