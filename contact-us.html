@@ -1579,6 +1579,7 @@
         }
     </style>
     <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="desktop.css">
 </head>
 <body>
     <div class="blob blob-1"></div>
@@ -1627,8 +1628,8 @@
                         <circle cx="11" cy="11" r="7" />
                         <path d="M20 20l-3.6-3.6" />
                     </svg>
-                    <input type="search" class="desk-search-input" placeholder="Search products"
-                        aria-label="Search products">
+                    <input type="search" class="desk-search-input" placeholder="Search products, stores"
+                        aria-label="Search products and stores">
                     <ul class="desk-search-results"></ul>
                 </div>
                 <button class="mobile-search" type="button" aria-label="Search the site">
@@ -1767,6 +1768,7 @@
         });
     </script>
 
+    <script src="stores-search.js"></script>
     <div class="search-overlay" id="m-search" aria-hidden="true">
         <div class="search-sheet">
             <div class="search-row">
@@ -1803,18 +1805,33 @@
                 ['Variety Box', 'variety-box.html', 'variety box gift sampler']
             ];
             window.siteSearchPages = pages;
+            function esc(s) {
+                return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+            }
+            function storeHitsFor(q) {
+                var stores = window.siteSearchStores || [];
+                if (!q) { return []; }
+                return stores.filter(function (store) {
+                    return store.search.indexOf(q) > -1;
+                });
+            }
+            function renderStoreHit(store) {
+                return '<li><a href="' + store.url + '"><strong>' + esc(store.name) + '</strong>' +
+                    '<span style="display:block;font-size:0.78rem;color:#7c6c54;line-height:1.4;">' + esc(store.info) + '</span></a></li>';
+            }
             function render(query) {
                 var q = (query || '').trim().toLowerCase();
                 var hits = pages.filter(function (page) {
                     return !q || page[0].toLowerCase().indexOf(q) > -1 || page[2].indexOf(q) > -1;
                 });
-                if (!hits.length) {
-                    list.innerHTML = '<li class="search-empty">No match. Try "chips", "tortillas" or "store".</li>';
+                var storeHits = storeHitsFor(q);
+                if (!hits.length && !storeHits.length) {
+                    list.innerHTML = '<li class="search-empty">No match. Try "chips", "tortillas" or a store name.</li>';
                     return;
                 }
                 list.innerHTML = hits.map(function (page) {
                     return '<li><a href="' + page[1] + '">' + page[0] + '</a></li>';
-                }).join('');
+                }).join('') + storeHits.slice(0, 12).map(renderStoreHit).join('');
             }
             function openPanel() {
                 panel.classList.add('open');
@@ -1851,18 +1868,33 @@
             var input = wrap.querySelector('.desk-search-input');
             var list = wrap.querySelector('.desk-search-results');
             var pages = window.siteSearchPages || [];
+            function esc(s) {
+                return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+            }
+            function storeHitsFor(q) {
+                var stores = window.siteSearchStores || [];
+                if (!q) { return []; }
+                return stores.filter(function (store) {
+                    return store.search.indexOf(q) > -1;
+                });
+            }
+            function renderStoreHit(store) {
+                return '<li><a href="' + store.url + '"><strong>' + esc(store.name) + '</strong>' +
+                    '<span style="display:block;font-size:0.78rem;color:#7c6c54;line-height:1.4;">' + esc(store.info) + '</span></a></li>';
+            }
             function render(query) {
                 var q = (query || '').trim().toLowerCase();
                 var hits = pages.filter(function (page) {
                     return !q || page[0].toLowerCase().indexOf(q) > -1 || page[2].indexOf(q) > -1;
                 });
-                if (!hits.length) {
-                    list.innerHTML = '<li class="desk-search-empty">No match. Try "chips" or "tortillas".</li>';
+                var storeHits = storeHitsFor(q);
+                if (!hits.length && !storeHits.length) {
+                    list.innerHTML = '<li class="desk-search-empty">No match. Try "chips", "tortillas" or a store name.</li>';
                     return;
                 }
                 list.innerHTML = hits.slice(0, 6).map(function (page) {
                     return '<li><a href="' + page[1] + '">' + page[0] + '</a></li>';
-                }).join('');
+                }).join('') + storeHits.slice(0, 8).map(renderStoreHit).join('');
             }
             function open() {
                 render(input.value);

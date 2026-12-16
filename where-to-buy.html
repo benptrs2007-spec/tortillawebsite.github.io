@@ -501,6 +501,20 @@
             letter-spacing: 0.5px;
         }
 
+        .store-address {
+            font-size: 0.78rem;
+            color: #6b6358;
+            margin-top: 4px;
+            line-height: 1.4;
+        }
+
+        .store-phone {
+            font-size: 0.78rem;
+            color: #7d6e53;
+            font-weight: 600;
+            margin-top: 2px;
+        }
+
 
 
 
@@ -1760,6 +1774,7 @@
     </style>
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="desktop.css">
 </head>
 <body>
     <div class="blob blob-1"></div>
@@ -1808,8 +1823,8 @@
                         <circle cx="11" cy="11" r="7" />
                         <path d="M20 20l-3.6-3.6" />
                     </svg>
-                    <input type="search" class="desk-search-input" placeholder="Search products"
-                        aria-label="Search products">
+                    <input type="search" class="desk-search-input" placeholder="Search products, stores"
+                        aria-label="Search products and stores">
                     <ul class="desk-search-results"></ul>
                 </div>
                 <button class="mobile-search" type="button" aria-label="Search the site">
@@ -1836,10 +1851,10 @@
 
         <div class="search-container">
             <div class="search-box">
-                <input type="text" id="postal-search" placeholder="Enter Postal Code (e.g. N3Y 2E5) or City (e.g. Simcoe)...">
+                <input type="text" id="postal-search" placeholder="Store name, City (e.g. Simcoe) or Postal Code (e.g. N3Y 2E5)...">
                 <button class="search-btn" id="search-btn">Find Stores</button>
             </div>
-            <p style="font-size: 0.8rem; color: #888; margin-top: 10px;">Search by city name or Canadian postal code to find stores closest to you.</p>
+            <p style="font-size: 0.8rem; color: #888; margin-top: 10px;">Search by store name, city name or Canadian postal code to find stores closest to you.</p>
         </div>
 
         <div id="nearby-results" class="store-list-container">
@@ -1860,6 +1875,7 @@
                         <div class="store-item"><div class="store-name">McKechnie Foods</div><div class="store-city">Aylmer</div></div>
                         <div class="store-item"><div class="store-name">Studer's Variety</div><div class="store-city">Aylmer</div></div>
                         <div class="store-item"><div class="store-name">Goodness Me!</div><div class="store-city">Barrie</div></div>
+                        <div class="store-item"><div class="store-name">Farm Little</div><div class="store-city">Bayfield</div><div class="store-address">37694 Mill Road, Bayfield, ON N0M 1G0</div><div class="store-phone">226-235-7141</div></div>
                         <div class="store-item"><div class="store-name">Kohli's Fresh Mart</div><div class="store-city">Bayham</div></div>
                         <div class="store-item"><div class="store-name">Pedros Mart Inc.</div><div class="store-city">Bayham</div></div>
                         <div class="store-item"><div class="store-name">Browndale Farm and Market</div><div class="store-city">Brant County</div></div>
@@ -1873,10 +1889,12 @@
                         <div class="store-item"><div class="store-name">Howe Family Farm Market</div><div class="store-city">Central Elgin</div></div>
                         <div class="store-item"><div class="store-name">Howe's Farm Market & Country Bakery</div><div class="store-city">Central Elgin</div></div>
                         <div class="store-item"><div class="store-name">Gerrie's Farm Market Inc</div><div class="store-city">Centre Wellington</div></div>
+                        <div class="store-item"><div class="store-name">Misty Meadows Market</div><div class="store-city">Conn</div><div class="store-address">031006 Grey County Road 14, Conn, ON N0G 1N0</div><div class="store-phone">(519) 323-4174</div></div>
                         <div class="store-item"><div class="store-name">Wholesome Pickins Market and Bakery</div><div class="store-city">Delhi</div></div>
                         <div class="store-item"><div class="store-name">The Healthy Lifestyle Store</div><div class="store-city">Dorchester</div></div>
                         <div class="store-item"><div class="store-name">Hope Eco-Farm Store</div><div class="store-city">Elgin County</div></div>
                         <div class="store-item"><div class="store-name">Mennomex</div><div class="store-city">Elgin County</div></div>
+                        <div class="store-item"><div class="store-name">The Utopia Market</div><div class="store-city">Feversham</div><div class="store-address">494611 Grey Road 2, Feversham, ON N0C 1C0</div><div class="store-phone">(519) 922-3232</div></div>
                         <div class="store-item"><div class="store-name">Clyde's Country Market</div><div class="store-city">Grey Highlands</div></div>
                         <div class="store-item"><div class="store-name">Kimberley General Store</div><div class="store-city">Grey Highlands</div></div>
                         <div class="store-item"><div class="store-name">Coastal Coffee</div><div class="store-city">Goderich</div></div>
@@ -1884,11 +1902,13 @@
                         <div class="store-item"><div class="store-name">Goodness Me! Natural Food Market</div><div class="store-city">Guelph</div></div>
                         <div class="store-item"><div class="store-name">Guelph Farmers' Market</div><div class="store-city">Guelph</div></div>
                         <div class="store-item"><div class="store-name">Market Fresh</div><div class="store-city">Guelph</div></div>
+                        <div class="store-item"><div class="store-name">The Stone Store</div><div class="store-city">Guelph</div><div class="store-address">14 Commercial Street, Guelph, ON N1H 2T7</div><div class="store-phone">(519) 821-2120</div></div>
                         <div class="store-item"><div class="store-name">Richardson's Farm and Market</div><div class="store-city">Haldimand County</div></div>
                         <div class="store-item"><div class="store-name">Goodness Me! Natural Food Market</div><div class="store-city">Hamilton</div></div>
                         <div class="store-item"><div class="store-name">Goodness Me! Natural Food Market</div><div class="store-city">Hamilton</div></div>
                         <div class="store-item"><div class="store-name">Goodness Me! Natural Food Market</div><div class="store-city">Hamilton</div></div>
                         <div class="store-item"><div class="store-name">Plan B Organic Farms</div><div class="store-city">Hamilton</div></div>
+                        <div class="store-item"><div class="store-name">Commonplace Market</div><div class="store-city">Kincardine</div><div class="store-address">737 Queen Street, Kincardine, ON N2Z 2Y2</div><div class="store-phone">(226) 992-0500</div></div>
                         <div class="store-item"><div class="store-name">Fiddleheads Health And Nutrition</div><div class="store-city">Kitchener</div></div>
                         <div class="store-item"><div class="store-name">Grainharvest Breadhouse Inc</div><div class="store-city">Kitchener</div></div>
                         <div class="store-item"><div class="store-name">Kitchener Market</div><div class="store-city">Kitchener</div></div>
@@ -1907,6 +1927,8 @@
                         <div class="store-item"><div class="store-name">Liiman's Mercado Mexicano</div><div class="store-city">North Perth</div></div>
                         <div class="store-item"><div class="store-name">Inside U Wellness</div><div class="store-city">Norwich</div></div>
                         <div class="store-item"><div class="store-name">Nature's Emporium</div><div class="store-city">Oakville</div></div>
+                        <div class="store-item"><div class="store-name">Harmony Whole Foods Market</div><div class="store-city">Orangeville</div><div class="store-address">163 First Street, Unit A, Orangeville, ON L9W 3J8</div><div class="store-phone">(519) 941-8961</div></div>
+                        <div class="store-item"><div class="store-name">Stranks Family Farms</div><div class="store-city">Owen Sound</div><div class="store-address">260 8th Street East, Owen Sound, ON N4K 1L1</div><div class="store-phone">226-568-3192</div></div>
                         <div class="store-item"><div class="store-name">DeVries Fruit Farm</div><div class="store-city">Pelham</div></div>
                         <div class="store-item"><div class="store-name">La Tienda Mexican Grocer & Take-Out</div><div class="store-city">Perth East</div></div>
                         <div class="store-item"><div class="store-name">Zehr's Country Market</div><div class="store-city">Perth East</div></div>
@@ -1915,7 +1937,7 @@
                         <div class="store-item"><div class="store-name">The Peanut Mill Natural Foods Market</div><div class="store-city">St. Catharines</div></div>
                         <div class="store-item"><div class="store-name">Briwood Farm Market Inc</div><div class="store-city">St. Thomas</div></div>
                         <div class="store-item"><div class="store-name">The Wild Hog Country Market</div><div class="store-city">Stratford</div></div>
-                        <div class="store-item"><div class="store-name">Farm Fresh Country Market</div><div class="store-city">Stoney Creek</div></div>
+                        <div class="store-item"><div class="store-name">Farm Fresh Country Market</div><div class="store-city">Stoney Creek</div><div class="store-address">904 Highway 8, Stoney Creek (Hamilton), ON L8E 5J2</div><div class="store-phone">(289) 649-0110</div></div>
                         <div class="store-item"><div class="store-name">Small Scale Farms</div><div class="store-city">Thorold</div></div>
                         <div class="store-item"><div class="store-name">Rinconcito Mexican Grocery</div><div class="store-city">Tillsonburg</div></div>
                         <div class="store-item"><div class="store-name">The Country Table</div><div class="store-city">Tillsonburg</div></div>
@@ -1925,6 +1947,7 @@
                         <div class="store-item"><div class="store-name">Nature's Emporium</div><div class="store-city">Vaughan</div></div>
                         <div class="store-item"><div class="store-name">Nature's Emporium</div><div class="store-city">Vaughan</div></div>
                         <div class="store-item"><div class="store-name">Granite Ridge Country Market</div><div class="store-city">Verner</div></div>
+                        <div class="store-item"><div class="store-name">Starseed Acres</div><div class="store-city">Walkerton</div><div class="store-address">2562 Highway 9, RR3, Walkerton, ON N0G 2V0</div></div>
                         <div class="store-item"><div class="store-name">Goodness Me! Natural Food Market</div><div class="store-city">Waterloo</div></div>
                         <div class="store-item"><div class="store-name">Vincenzo's</div><div class="store-city">Waterloo</div></div>
                         <div class="store-item"><div class="store-name">Wild Meadows Farm</div><div class="store-city">West Grey</div></div>
@@ -2078,6 +2101,7 @@
             const cityCoords = {
                 'Aylmer': [42.77, -80.98],
                 'Barrie': [44.37, -79.68],
+                'Bayfield': [43.5514, -81.6681],
                 'Bayham': [42.73, -80.78],
                 'Brant County': [43.15, -80.35],
                 'Brantford': [43.14, -80.26],
@@ -2086,15 +2110,18 @@
                 'Cambridge': [43.36, -80.31],
                 'Central Elgin': [42.74, -81.11],
                 'Centre Wellington': [43.68, -80.42],
+                'Conn': [43.9981, -80.5692],
                 'Delhi': [42.85, -80.49],
                 'Dorchester': [42.983, -81.067],
                 'Edmonton': [53.54, -113.49],
                 'Elgin County': [42.75, -81.16],
+                'Feversham': [44.3366, -80.3774],
                 'Grey Highlands': [44.3, -80.5],
                 'Goderich': [43.7333, -81.7],
                 'Guelph': [43.54, -80.25],
                 'Haldimand County': [42.9, -79.9],
                 'Hamilton': [43.25, -79.87],
+                'Kincardine': [44.1759, -81.6359],
                 'Kitchener': [43.45, -80.49],
                 'Linwood': [43.58, -80.72],
                 'London': [42.98, -81.24],
@@ -2107,6 +2134,8 @@
                 'Norwich': [42.99, -80.6],
                 'Oakville': [43.45, -79.68],
                 'Okotoks': [50.73, -113.98],
+                'Orangeville': [43.9256, -80.0991],
+                'Owen Sound': [44.5642, -80.9414],
                 'Pelham': [43.03, -79.3],
                 'Perth East': [43.47, -80.95],
                 'Simcoe': [42.8372, -80.3039],
@@ -2122,6 +2151,7 @@
                 'Toronto': [43.65, -79.38],
                 'Vaughan': [43.83, -79.50],
                 'Verner': [46.4, -80.1],
+                'Walkerton': [44.1109, -81.1867],
                 'Waterloo': [43.46, -80.52],
                 'West Grey': [44.1, -80.8],
                 'Wilmot': [43.4, -80.6],
@@ -2133,7 +2163,19 @@
             const searchBtn = document.getElementById('search-btn');
             const resultsSection = document.getElementById('nearby-results');
             const resultsGrid = document.getElementById('nearby-grid');
-            const locationSpan = document.getElementById('search-location');
+            let locationSpan = document.getElementById('search-location');
+
+            function setResultsTitle(prefix, value) {
+                const title = resultsSection.querySelector('.results-title');
+                if (!title) return;
+                title.textContent = prefix + ' ';
+                locationSpan = document.createElement('span');
+                locationSpan.id = 'search-location';
+                locationSpan.className = 'cursive';
+                locationSpan.style.fontSize = '1.4rem';
+                locationSpan.textContent = value;
+                title.appendChild(locationSpan);
+            }
 
             // Haversine formula to calculate distance in km
             function getDistance(lat1, lon1, lat2, lon2) {
@@ -2164,14 +2206,12 @@
                 return null;
             }
 
-            // Helper to check if a query matches any store name or city in the HTML
+            // Helper to check if a query matches any store name, city, address or phone in the HTML
             function queryMatchesStoreOrCityInHtml(query) {
                 const upperQuery = query.toUpperCase().trim();
                 let found = false;
                 document.querySelectorAll('.store-item').forEach(item => {
-                    const name = item.querySelector('.store-name').textContent.toUpperCase();
-                    const city = item.querySelector('.store-city').textContent.toUpperCase();
-                    if (name.includes(upperQuery) || city.includes(upperQuery)) {
+                    if (item.textContent.toUpperCase().includes(upperQuery)) {
                         found = true;
                     }
                 });
@@ -2184,7 +2224,7 @@
 
                 resultsGrid.innerHTML = '<div class="no-results">Searching...</div>';
                 resultsSection.style.display = 'block';
-                locationSpan.textContent = rawQuery;
+                setResultsTitle('Closest to', rawQuery);
 
                 // Clean postal code format (strip spaces and hyphens)
                 const cleanQuery = rawQuery.replace(/[\s-]/g, '').toUpperCase();
@@ -2348,12 +2388,10 @@
             window.findClosestStores = findClosestStores;
 
             function filterStoresByText(query) {
+                const upperQuery = query.toUpperCase().trim();
                 const matches = [];
                 document.querySelectorAll('.store-item').forEach(item => {
-                    const name = item.querySelector('.store-name').textContent.toUpperCase();
-                    const city = item.querySelector('.store-city').textContent.toUpperCase();
-                    
-                    if (name.includes(query) || city.includes(query)) {
+                    if (item.textContent.toUpperCase().includes(upperQuery)) {
                         matches.push({ element: item.cloneNode(true) });
                     }
                 });
@@ -2369,6 +2407,8 @@
                     resultsGrid.innerHTML = '<div class="no-results">No stores found matching your search.</div>';
                 }
                 
+                resultsSection.style.display = 'block';
+                setResultsTitle('Matches for', query);
                 resultsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
             }
 
@@ -2376,6 +2416,14 @@
             searchInput.addEventListener('keypress', (e) => {
                 if (e.key === 'Enter') performSearch();
             });
+
+            // Pre-fill the store search when arriving from the header search
+            // (e.g. where-to-buy.html?store=Commonplace%20Market).
+            const storeParam = new URLSearchParams(window.location.search).get('store');
+            if (storeParam) {
+                searchInput.value = storeParam;
+                performSearch();
+            }
         });
     </script>
 
@@ -2475,10 +2523,18 @@
                 ["Coastal Coffee",44.0002039,-81.6713259,"Kintail Line, Ashfield–Colborne–Wawanosh, ON N2Z 2X3"],
                 ["Maitland Market and Supply",43.710719,-81.661857,"Porter's Hill Line, Central Huron, ON N7A 3X8"],
                 ["The Healthy Lifestyle Store",42.9895828,-81.0651949,"Catherine Street, Dorchester, ON N0L 1G0"],
-                ["Farm Fresh Country Market",43.2100226,-79.6823028,"Highway 8, Hamilton, ON L8E 5H7"],
+                ["Farm Fresh Country Market",43.2100226,-79.6823028,"904 Highway 8, Stoney Creek (Hamilton), ON L8E 5J2"],
                 ["The Windmill Country Market",43.0778965,-80.3138351,"Burtch Road, Mount Pleasant, ON N0E 1K0"],
                 ["The Country Table",42.87824,-80.7434318,"Vance Drive, Tillsonburg, ON N4G 5K9"],
-                ["Quarter Master Natural Foods",42.9717449,-81.252367,"176 Wortley Rd, London, ON N6C 3P7"]
+                ["Quarter Master Natural Foods",42.9717449,-81.252367,"176 Wortley Rd, London, ON N6C 3P7"],
+                ["Harmony Whole Foods Market",43.9256236,-80.099063,"163 First Street, Unit A, Orangeville, ON L9W 3J8"],
+                ["The Stone Store",43.5444519,-80.2521578,"14 Commercial Street, Guelph, ON N1H 2T7"],
+                ["Farm Little",43.5513785,-81.6680844,"37694 Mill Road, Bayfield, ON N0M 1G0"],
+                ["Starseed Acres",44.1108704,-81.1866547,"2562 Highway 9, RR3, Walkerton, ON N0G 2V0"],
+                ["Stranks Family Farms",44.5641564,-80.9413619,"260 8th Street East, Owen Sound, ON N4K 1L1"],
+                ["Misty Meadows Market",43.9981244,-80.5692243,"031006 Grey County Road 14, Conn, ON N0G 1N0"],
+                ["The Utopia Market",44.336593,-80.3774178,"494611 Grey Road 2, Feversham, ON N0C 1C0"],
+                ["Commonplace Market",44.1758891,-81.6358735,"737 Queen Street, Kincardine, ON N2Z 2Y2"]
             ];
 
             var map = L.map(mapEl, {
@@ -2543,6 +2599,7 @@
         });
     </script>
 
+    <script src="stores-search.js"></script>
     <div class="search-overlay" id="m-search" aria-hidden="true">
         <div class="search-sheet">
             <div class="search-row">
@@ -2579,18 +2636,33 @@
                 ['Variety Box', 'variety-box.html', 'variety box gift sampler']
             ];
             window.siteSearchPages = pages;
+            function esc(s) {
+                return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+            }
+            function storeHitsFor(q) {
+                var stores = window.siteSearchStores || [];
+                if (!q) { return []; }
+                return stores.filter(function (store) {
+                    return store.search.indexOf(q) > -1;
+                });
+            }
+            function renderStoreHit(store) {
+                return '<li><a href="' + store.url + '"><strong>' + esc(store.name) + '</strong>' +
+                    '<span style="display:block;font-size:0.78rem;color:#7c6c54;line-height:1.4;">' + esc(store.info) + '</span></a></li>';
+            }
             function render(query) {
                 var q = (query || '').trim().toLowerCase();
                 var hits = pages.filter(function (page) {
                     return !q || page[0].toLowerCase().indexOf(q) > -1 || page[2].indexOf(q) > -1;
                 });
-                if (!hits.length) {
-                    list.innerHTML = '<li class="search-empty">No match. Try "chips", "tortillas" or "store".</li>';
+                var storeHits = storeHitsFor(q);
+                if (!hits.length && !storeHits.length) {
+                    list.innerHTML = '<li class="search-empty">No match. Try "chips", "tortillas" or a store name.</li>';
                     return;
                 }
                 list.innerHTML = hits.map(function (page) {
                     return '<li><a href="' + page[1] + '">' + page[0] + '</a></li>';
-                }).join('');
+                }).join('') + storeHits.slice(0, 12).map(renderStoreHit).join('');
             }
             function openPanel() {
                 panel.classList.add('open');
@@ -2627,18 +2699,33 @@
             var input = wrap.querySelector('.desk-search-input');
             var list = wrap.querySelector('.desk-search-results');
             var pages = window.siteSearchPages || [];
+            function esc(s) {
+                return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+            }
+            function storeHitsFor(q) {
+                var stores = window.siteSearchStores || [];
+                if (!q) { return []; }
+                return stores.filter(function (store) {
+                    return store.search.indexOf(q) > -1;
+                });
+            }
+            function renderStoreHit(store) {
+                return '<li><a href="' + store.url + '"><strong>' + esc(store.name) + '</strong>' +
+                    '<span style="display:block;font-size:0.78rem;color:#7c6c54;line-height:1.4;">' + esc(store.info) + '</span></a></li>';
+            }
             function render(query) {
                 var q = (query || '').trim().toLowerCase();
                 var hits = pages.filter(function (page) {
                     return !q || page[0].toLowerCase().indexOf(q) > -1 || page[2].indexOf(q) > -1;
                 });
-                if (!hits.length) {
-                    list.innerHTML = '<li class="desk-search-empty">No match. Try "chips" or "tortillas".</li>';
+                var storeHits = storeHitsFor(q);
+                if (!hits.length && !storeHits.length) {
+                    list.innerHTML = '<li class="desk-search-empty">No match. Try "chips", "tortillas" or a store name.</li>';
                     return;
                 }
                 list.innerHTML = hits.slice(0, 6).map(function (page) {
                     return '<li><a href="' + page[1] + '">' + page[0] + '</a></li>';
-                }).join('');
+                }).join('') + storeHits.slice(0, 8).map(renderStoreHit).join('');
             }
             function open() {
                 render(input.value);
