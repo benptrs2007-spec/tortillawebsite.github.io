@@ -43,7 +43,7 @@
     }
 
     header .logo-container img {
-        height: clamp(48px, 4vw, 64px) !important;
+        height: clamp(54px, 4.4vw, 72px) !important;
         width: auto !important;
         max-width: none !important;
         margin: 0 !important;
@@ -322,7 +322,7 @@
     }
 
     header .logo-container img {
-        height: 42px !important;
+        height: 46px !important;
     }
 
     header .nav-inner {

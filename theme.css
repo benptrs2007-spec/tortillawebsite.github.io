@@ -45,6 +45,10 @@ body {
         -webkit-backdrop-filter: blur(14px);
     }
 
+    header .logo-container img {
+        height: 54px !important;
+    }
+
     header .mobile-search,
     header .hamburger {
         background: #fffdf8 !important;
