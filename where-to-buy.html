@@ -2165,6 +2165,7 @@
             const resultsSection = document.getElementById('nearby-results');
             const resultsGrid = document.getElementById('nearby-grid');
             let locationSpan = document.getElementById('search-location');
+            const hasPinParam = new URLSearchParams(window.location.search).get('pin') !== null;
 
             function setResultsTitle(prefix, value) {
                 const title = resultsSection.querySelector('.results-title');
@@ -2250,7 +2251,7 @@
                                         return addrType !== 'county' && !name.includes('county');
                                     });
                                     if (nonCounty) bestResult = nonCounty;
-                                    findClosestStores(parseFloat(bestResult.lat), parseFloat(bestResult.lon));
+                                    findClosestStores(parseFloat(bestResult.lat), parseFloat(bestResult.lon), hasPinParam ? false : undefined);
                                     return;
                                 }
                             }
@@ -2265,7 +2266,7 @@
                         if (response.ok) {
                             const data = await response.json();
                             if (data && data.places && data.places.length > 0) {
-                                findClosestStores(parseFloat(data.places[0].latitude), parseFloat(data.places[0].longitude));
+                                findClosestStores(parseFloat(data.places[0].latitude), parseFloat(data.places[0].longitude), hasPinParam ? false : undefined);
                                 return;
                             }
                         }
@@ -2286,7 +2287,7 @@
                                     return addrType !== 'county' && !name.includes('county');
                                 });
                                 if (nonCounty) bestResult = nonCounty;
-                                findClosestStores(parseFloat(bestResult.lat), parseFloat(bestResult.lon));
+                                findClosestStores(parseFloat(bestResult.lat), parseFloat(bestResult.lon), hasPinParam ? false : undefined);
                                 return;
                             }
                         }
@@ -2301,13 +2302,13 @@
                     // 1. Try direct/local city matching from our coordinate dictionary
                     const localCoords = getLocalCityCoords(rawQuery);
                     if (localCoords) {
-                        findClosestStores(localCoords[0], localCoords[1]);
+                        findClosestStores(localCoords[0], localCoords[1], hasPinParam ? false : undefined);
                         return;
                     }
 
                     // 2. Try simple text match in the store list HTML
                     if (queryMatchesStoreOrCityInHtml(rawQuery)) {
-                        filterStoresByText(rawQuery);
+                        filterStoresByText(rawQuery, hasPinParam);
                         return;
                     }
 
@@ -2332,7 +2333,7 @@
                                     if (nonCounty) bestResult = nonCounty;
                                 }
 
-                                findClosestStores(parseFloat(bestResult.lat), parseFloat(bestResult.lon));
+                                findClosestStores(parseFloat(bestResult.lat), parseFloat(bestResult.lon), hasPinParam ? false : undefined);
                                 return;
                             }
                         }
@@ -2341,7 +2342,7 @@
                     }
 
                     // 4. Final fallback to text filtering
-                    filterStoresByText(rawQuery);
+                    filterStoresByText(rawQuery, hasPinParam);
                 }
             }
 
@@ -2388,7 +2389,7 @@
             // Expose to the map script so geolocation can populate "Closest to you"
             window.findClosestStores = findClosestStores;
 
-            function filterStoresByText(query) {
+            function filterStoresByText(query, noScroll) {
                 const upperQuery = query.toUpperCase().trim();
                 const matches = [];
                 document.querySelectorAll('.store-item').forEach(item => {
@@ -2410,7 +2411,9 @@
                 
                 resultsSection.style.display = 'block';
                 setResultsTitle('Matches for', query);
-                resultsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                if (!noScroll) {
+                    resultsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
             }
 
             searchBtn.addEventListener('click', performSearch);
@@ -2550,9 +2553,11 @@
             }).addTo(map);
 
             var bounds = [];
+            var markers = [];
             pins.forEach(function (p) {
                 var marker = L.marker([p[1], p[2]]).addTo(map);
                 marker.bindPopup('<strong>' + p[0] + '</strong>' + (p[3] ? '<br><span style="font-size:0.9em;color:#666;">' + p[3] + '</span>' : ''));
+                markers.push(marker);
                 bounds.push([p[1], p[2]]);
             });
 
@@ -2562,12 +2567,48 @@
                 map.setView([43.4, -98], 4);
             }
 
+            // Zoom to the store chosen from the header search
+            // (where-to-buy.html?store=Name&pin=N).
+            var searchParams = new URLSearchParams(window.location.search);
+            var pinParam = searchParams.get('pin');
+            var selectedPin = null;
+            if (pinParam !== null && /^\d+$/.test(pinParam)) {
+                var pinIndex = parseInt(pinParam, 10);
+                if (pins[pinIndex]) selectedPin = pinIndex;
+            } else {
+                var storeName = searchParams.get('store');
+                if (storeName) {
+                    var nameMatches = [];
+                    pins.forEach(function (p, i) { if (p[0] === storeName) nameMatches.push(i); });
+                    if (nameMatches.length === 1) selectedPin = nameMatches[0];
+                }
+            }
+
+            function focusStorePin(index) {
+                var p = pins[index];
+                if (!p) return;
+                map.invalidateSize();
+                map.setView([p[1], p[2]], 14);
+                if (markers[index]) markers[index].openPopup();
+            }
+
+            if (selectedPin !== null) {
+                focusStorePin(selectedPin);
+                setTimeout(function () { focusStorePin(selectedPin); }, 450);
+                setTimeout(function () {
+                    var mapBox = mapEl.closest('.map-container') || mapEl;
+                    mapBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }, 500);
+            }
+
             // Recompute size once the layout/scroll-reveal animation settles.
             setTimeout(function () { map.invalidateSize(); }, 400);
 
             // On first visit, ask for the visitor's location so the map can show
             // their position and the closest stores appear below.
-            if (navigator.geolocation) {
+            // Skip it when a store was chosen from the header search, so the
+            // map stays on that store's pin.
+            if (navigator.geolocation && selectedPin === null) {
                 navigator.geolocation.getCurrentPosition(function (pos) {
                     var lat = pos.coords.latitude;
                     var lng = pos.coords.longitude;
