@@ -299,8 +299,7 @@
     }
 
     .store-address,
-    .store-phone,
-    .store-email {
+    .store-phone {
         font-size: clamp(13px, 0.82vw, 15px) !important;
     }
 
