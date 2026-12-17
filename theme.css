@@ -33,18 +33,7 @@ body {
         background-attachment: scroll !important;
     }
 
-    /* Header bar: soft cream-white pill instead of a transparent bar */
-    header .glass-nav-wrapper {
-        background: rgba(255, 253, 248, 0.94) !important;
-        border: 1px solid rgba(206, 170, 112, 0.45) !important;
-        border-radius: 14px !important;
-        box-shadow: 0 4px 18px rgba(140, 95, 40, 0.10) !important;
-        padding-left: 10px !important;
-        padding-right: 10px !important;
-        backdrop-filter: blur(14px);
-        -webkit-backdrop-filter: blur(14px);
-    }
-
+    /* Header bar: borderless and transparent, like before */
     header .logo-container img {
         height: 54px !important;
     }
