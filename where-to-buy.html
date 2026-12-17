@@ -2257,7 +2257,33 @@
                 return found;
             }
 
-            async function performSearch() {
+            // Zoom the map to the pin of a store card (reads its directions link coords).
+            function zoomMapToTopResult(storeEl) {
+                if (!storeEl) return;
+                const link = storeEl.querySelector('.store-directions');
+                const href = link ? (link.getAttribute('href') || '') : '';
+                const match = /destination=(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/.exec(href);
+                if (!match) return;
+                const lat = parseFloat(match[1]);
+                const lng = parseFloat(match[2]);
+                const focus = () => {
+                    if (typeof window.zoomMapToStore === 'function') {
+                        window.zoomMapToStore(lat, lng);
+                        return true;
+                    }
+                    return false;
+                };
+                if (focus()) return;
+                // The map script loads after this script, so retry until it is ready.
+                let tries = 0;
+                const timer = setInterval(() => {
+                    tries++;
+                    if (focus() || tries >= 20) clearInterval(timer);
+                }, 50);
+            }
+
+            async function performSearch(zoomMap) {
+                if (zoomMap === undefined) zoomMap = true;
                 const rawQuery = searchInput.value.trim();
                 if (!rawQuery) return;
 
@@ -2288,7 +2314,7 @@
                                         return addrType !== 'county' && !name.includes('county');
                                     });
                                     if (nonCounty) bestResult = nonCounty;
-                                    findClosestStores(parseFloat(bestResult.lat), parseFloat(bestResult.lon), hasPinParam ? false : undefined);
+                                    findClosestStores(parseFloat(bestResult.lat), parseFloat(bestResult.lon), hasPinParam ? false : undefined, zoomMap);
                                     return;
                                 }
                             }
@@ -2303,7 +2329,7 @@
                         if (response.ok) {
                             const data = await response.json();
                             if (data && data.places && data.places.length > 0) {
-                                findClosestStores(parseFloat(data.places[0].latitude), parseFloat(data.places[0].longitude), hasPinParam ? false : undefined);
+                                findClosestStores(parseFloat(data.places[0].latitude), parseFloat(data.places[0].longitude), hasPinParam ? false : undefined, zoomMap);
                                 return;
                             }
                         }
@@ -2324,7 +2350,7 @@
                                     return addrType !== 'county' && !name.includes('county');
                                 });
                                 if (nonCounty) bestResult = nonCounty;
-                                findClosestStores(parseFloat(bestResult.lat), parseFloat(bestResult.lon), hasPinParam ? false : undefined);
+                                findClosestStores(parseFloat(bestResult.lat), parseFloat(bestResult.lon), hasPinParam ? false : undefined, zoomMap);
                                 return;
                             }
                         }
@@ -2339,13 +2365,13 @@
                     // 1. Try direct/local city matching from our coordinate dictionary
                     const localCoords = getLocalCityCoords(rawQuery);
                     if (localCoords) {
-                        findClosestStores(localCoords[0], localCoords[1], hasPinParam ? false : undefined);
+                        findClosestStores(localCoords[0], localCoords[1], hasPinParam ? false : undefined, zoomMap);
                         return;
                     }
 
                     // 2. Try simple text match in the store list HTML
                     if (queryMatchesStoreOrCityInHtml(rawQuery)) {
-                        filterStoresByText(rawQuery, hasPinParam);
+                        filterStoresByText(rawQuery, hasPinParam, zoomMap);
                         return;
                     }
 
@@ -2370,7 +2396,7 @@
                                     if (nonCounty) bestResult = nonCounty;
                                 }
 
-                                findClosestStores(parseFloat(bestResult.lat), parseFloat(bestResult.lon), hasPinParam ? false : undefined);
+                                findClosestStores(parseFloat(bestResult.lat), parseFloat(bestResult.lon), hasPinParam ? false : undefined, zoomMap);
                                 return;
                             }
                         }
@@ -2379,11 +2405,11 @@
                     }
 
                     // 4. Final fallback to text filtering
-                    filterStoresByText(rawQuery, hasPinParam);
+                    filterStoresByText(rawQuery, hasPinParam, zoomMap);
                 }
             }
 
-            function findClosestStores(userLat, userLng, scrollToResults) {
+            function findClosestStores(userLat, userLng, scrollToResults, zoomToTop) {
                 const allStores = [];
                 document.querySelectorAll('.store-item').forEach(item => {
                     const name = item.querySelector('.store-name').textContent;
@@ -2414,6 +2440,8 @@
 
                 if (topStores.length === 0) {
                     resultsGrid.innerHTML = '<div class="no-results">No stores found near this location.</div>';
+                } else if (zoomToTop) {
+                    zoomMapToTopResult(topStores[0].element);
                 }
                 
                 // Scroll to results (skipped when geolocation fires on page load so
@@ -2426,7 +2454,7 @@
             // Expose to the map script so geolocation can populate "Closest to you"
             window.findClosestStores = findClosestStores;
 
-            function filterStoresByText(query, noScroll) {
+            function filterStoresByText(query, noScroll, zoomToTop) {
                 const upperQuery = query.toUpperCase().trim();
                 const matches = [];
                 document.querySelectorAll('.store-item').forEach(item => {
@@ -2444,6 +2472,8 @@
 
                 if (matches.length === 0) {
                     resultsGrid.innerHTML = '<div class="no-results">No stores found matching your search.</div>';
+                } else if (zoomToTop) {
+                    zoomMapToTopResult(matches[0].element);
                 }
                 
                 resultsSection.style.display = 'block';
@@ -2463,7 +2493,7 @@
             const storeParam = new URLSearchParams(window.location.search).get('store');
             if (storeParam) {
                 searchInput.value = storeParam;
-                performSearch();
+                performSearch(false);
             }
         });
     </script>
@@ -2627,6 +2657,19 @@
                 map.setView([p[1], p[2]], 14);
                 if (markers[index]) markers[index].openPopup();
             }
+
+            // Zoom the map to a store pin by its coordinates (used by the store search box).
+            window.zoomMapToStore = function (lat, lng) {
+                if (!isFinite(lat) || !isFinite(lng)) return;
+                for (var i = 0; i < pins.length; i++) {
+                    if (Math.abs(pins[i][1] - lat) < 0.00001 && Math.abs(pins[i][2] - lng) < 0.00001) {
+                        focusStorePin(i);
+                        return;
+                    }
+                }
+                map.invalidateSize();
+                map.setView([lat, lng], 14);
+            };
 
             if (selectedPin !== null) {
                 focusStorePin(selectedPin);
