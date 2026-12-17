@@ -276,7 +276,7 @@
     }
 
     .region-accordion.active .region-content {
-        max-height: 5000px;
+        max-height: 20000px;
         padding-left: clamp(25px, 2.4vw, 40px) !important;
         padding-right: clamp(25px, 2.4vw, 40px) !important;
     }
