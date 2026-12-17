@@ -173,6 +173,15 @@ body {
     background: radial-gradient(circle, rgba(182, 138, 100, 0.14) 0%, rgba(182, 138, 100, 0) 70%) !important;
 }
 
+/* Keep the decorative blobs inside the screen so the page never scrolls sideways */
+.blob-1 {
+    left: 20px !important;
+}
+
+.blob-2 {
+    right: 80px !important;
+}
+
 /* --- Brighter cards --- */
 .story-section > div,
 .spotlight-card,
