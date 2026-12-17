@@ -27,9 +27,148 @@ body {
     color: var(--text-main) !important;
 }
 
+/* --- Phone view: the bright cream theme, with the phone header laid out as before --- */
 @media (max-width: 900px) {
     body {
         background-attachment: scroll !important;
+    }
+
+    /* Header bar: soft cream-white pill instead of a transparent bar */
+    header .glass-nav-wrapper {
+        background: rgba(255, 253, 248, 0.94) !important;
+        border: 1px solid rgba(206, 170, 112, 0.45) !important;
+        border-radius: 14px !important;
+        box-shadow: 0 4px 18px rgba(140, 95, 40, 0.10) !important;
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+    }
+
+    header .mobile-search,
+    header .hamburger {
+        background: #fffdf8 !important;
+        border: 1px solid rgba(206, 170, 112, 0.5) !important;
+        box-shadow: 0 2px 6px rgba(140, 95, 40, 0.10) !important;
+        color: #3a2a1b !important;
+    }
+
+    header .mobile-search:hover,
+    header .hamburger:hover {
+        background: #fff6e6 !important;
+        border-color: #a36b22 !important;
+    }
+
+    header .hamburger span {
+        background: #3a2a1b !important;
+    }
+
+    /* Phone menu panel */
+    header .nav-links {
+        background: #fffdf8 !important;
+        border: 1px solid rgba(206, 170, 112, 0.5) !important;
+        box-shadow: 0 18px 40px rgba(130, 92, 45, 0.16) !important;
+    }
+
+    header .nav-links li {
+        border-bottom-color: rgba(206, 170, 112, 0.35) !important;
+    }
+
+    header .nav-links a {
+        color: #3a2a1b !important;
+    }
+
+    header .nav-links a:hover {
+        color: #b4782a !important;
+    }
+
+    header .dropdown-menu {
+        background: #fffdf8 !important;
+        border-color: rgba(206, 170, 112, 0.5) !important;
+    }
+
+    header .dropdown-menu li a {
+        color: #8f5a1c !important;
+    }
+
+    header .dropdown-menu li a:hover {
+        color: #a86a20 !important;
+    }
+
+    /* Phone search sheet */
+    .search-overlay.open {
+        background: rgba(58, 42, 27, 0.42) !important;
+    }
+
+    .search-sheet {
+        background: #fffdf8 !important;
+        border-bottom: 1px solid rgba(206, 170, 112, 0.45);
+        box-shadow: 0 14px 30px rgba(130, 92, 45, 0.18) !important;
+    }
+
+    .search-row .search-icon,
+    .search-cancel {
+        color: #a86c28 !important;
+    }
+
+    .search-row input {
+        background: #fffefa !important;
+        border-color: rgba(206, 170, 112, 0.5) !important;
+        color: #3f3020 !important;
+    }
+
+    .search-row input::placeholder {
+        color: #9a8467 !important;
+    }
+
+    .search-results a {
+        color: #4a3b2c !important;
+        border-bottom-color: rgba(206, 170, 112, 0.35) !important;
+    }
+
+    .search-results a:hover,
+    .search-results a:focus {
+        background: rgba(242, 196, 110, 0.18) !important;
+    }
+
+    .search-empty {
+        color: #8a7458 !important;
+    }
+
+    /* Sale banner: same brighter red as desktop */
+    .promo-banner {
+        background: linear-gradient(90deg, #b0192a 0%, #e03a4f 50%, #b0192a 100%) !important;
+        border-bottom-color: rgba(255, 233, 220, 0.28) !important;
+    }
+
+    .promo-banner::before {
+        color: #ffe9dc !important;
+    }
+
+    /* Home page phone hero */
+    .hero h1 {
+        color: #3b2a19 !important;
+    }
+
+    .hero h1 .cursive {
+        color: #bf8226 !important;
+    }
+
+    .hero-content p {
+        color: #4a3b2c !important;
+    }
+
+    .hero .frame {
+        background: #fffdf8 !important;
+        box-shadow: 0 12px 30px rgba(140, 95, 40, 0.14) !important;
+    }
+
+    .slide-dots button {
+        background: rgba(206, 170, 112, 0.4) !important;
+    }
+
+    .slide-dots button.active {
+        background: #c2872e !important;
     }
 }
 
