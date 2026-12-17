@@ -10,7 +10,7 @@ window.siteSearchStores = [
     "postal": "N5H 2R1",
     "phone": "519-765-2662",
     "info": "560 Talbot Street East, Aylmer, ON N5H 2R1 • 519-765-2662",
-    "url": "where-to-buy.html?store=Sunrise&pin=41",
+    "url": "where-to-buy.html?store=Sunrise&pin=40",
     "search": "sunrise aylmer 560 talbot street east aylmer on n5h 2r1 n5h2r1 519-765-2662 store"
   },
   {
@@ -32,7 +32,7 @@ window.siteSearchStores = [
     "postal": "N5H 1K2",
     "phone": "226-374-6771",
     "info": "300 Talbot Street West, Aylmer, ON N5H 1K2 • 226-374-6771",
-    "url": "where-to-buy.html?store=HB%20Market&pin=60",
+    "url": "where-to-buy.html?store=HB%20Market&pin=59",
     "search": "hb market aylmer 300 talbot street west aylmer on n5h 1k2 n5h1k2 226-374-6771 store"
   },
   {
@@ -54,7 +54,7 @@ window.siteSearchStores = [
     "postal": "N5H 2E2",
     "phone": "519-773-9016",
     "info": "350 John Street South, Aylmer, ON N5H 2E2 • 519-773-9016",
-    "url": "where-to-buy.html?store=Studer's%20Variety&pin=49",
+    "url": "where-to-buy.html?store=Studer's%20Variety&pin=48",
     "search": "studer's variety aylmer 350 john street south aylmer on n5h 2e2 n5h2e2 519-773-9016 store"
   },
   {
@@ -76,7 +76,7 @@ window.siteSearchStores = [
     "postal": "N0M 1G0",
     "phone": "226-235-7141",
     "info": "37694 Mill Road, Bayfield, ON N0M 1G0 • 226-235-7141",
-    "url": "where-to-buy.html?store=Farm%20Little&pin=93",
+    "url": "where-to-buy.html?store=Farm%20Little&pin=92",
     "search": "farm little bayfield 37694 mill road bayfield on n0m 1g0 n0m1g0 226-235-7141 store"
   },
   {
@@ -109,7 +109,7 @@ window.siteSearchStores = [
     "postal": "N3L 3E2",
     "phone": "519-732-1505",
     "info": "740 West Dumfries Road, Paris, ON N3L 3E2 • 519-732-1505",
-    "url": "where-to-buy.html?store=Browndale%20Farm%20and%20Market&pin=54",
+    "url": "where-to-buy.html?store=Browndale%20Farm%20and%20Market&pin=53",
     "search": "browndale farm and market brant county 740 west dumfries road paris on n3l 3e2 n3l3e2 519-732-1505 store"
   },
   {
@@ -120,7 +120,7 @@ window.siteSearchStores = [
     "postal": "N0E 1L0",
     "phone": "519-861-1640",
     "info": "18 King Street South, Oakland, ON N0E 1L0 • 519-861-1640",
-    "url": "where-to-buy.html?store=Chary%20Picker%20Country%20Market&pin=53",
+    "url": "where-to-buy.html?store=Chary%20Picker%20Country%20Market&pin=52",
     "search": "chary picker country market brant county 18 king street south oakland on n0e 1l0 n0e1l0 519-861-1640 store"
   },
   {
@@ -131,7 +131,7 @@ window.siteSearchStores = [
     "postal": "L9G 3L1",
     "phone": "905-765-1479",
     "info": "774 Sawmill Road, Ancaster, ON L9G 3L1 • 905-765-1479",
-    "url": "where-to-buy.html?store=Fenwood%20Farm&pin=62",
+    "url": "where-to-buy.html?store=Fenwood%20Farm&pin=61",
     "search": "fenwood farm brant county 774 sawmill road ancaster on l9g 3l1 l9g3l1 905-765-1479 store"
   },
   {
@@ -175,7 +175,7 @@ window.siteSearchStores = [
     "postal": "L7M 5A5",
     "phone": "289-427-5075",
     "info": "2180 Itabashi Way, Burlington, ON L7M 5A5 • 289-427-5075",
-    "url": "where-to-buy.html?store=Nature's%20Emporium&pin=70",
+    "url": "where-to-buy.html?store=Nature's%20Emporium&pin=69",
     "search": "nature's emporium burlington 2180 itabashi way burlington on l7m 5a5 l7m5a5 289-427-5075 store"
   },
   {
@@ -186,7 +186,7 @@ window.siteSearchStores = [
     "postal": "N5P 3S8",
     "phone": "519-637-2890",
     "info": "6548 Sunset Road, St. Thomas, ON N5P 3S8 • 519-637-2890",
-    "url": "where-to-buy.html?store=Burkes%20Produce%20Market&pin=57",
+    "url": "where-to-buy.html?store=Burkes%20Produce%20Market&pin=56",
     "search": "burkes produce market central elgin 6548 sunset road st. thomas on n5p 3s8 n5p3s8 519-637-2890 store"
   },
   {
@@ -230,7 +230,7 @@ window.siteSearchStores = [
     "postal": "N0G 1N0",
     "phone": "(519) 323-4174",
     "info": "031006 Grey County Road 14, Conn, ON N0G 1N0 • (519) 323-4174",
-    "url": "where-to-buy.html?store=Misty%20Meadows%20Market&pin=96",
+    "url": "where-to-buy.html?store=Misty%20Meadows%20Market&pin=95",
     "search": "misty meadows market conn 031006 grey county road 14 conn on n0g 1n0 n0g1n0 (519) 323-4174 store"
   },
   {
@@ -252,7 +252,7 @@ window.siteSearchStores = [
     "postal": "N0L 1G0",
     "phone": "519-268-7551",
     "info": "4123 Catherine Street, Dorchester, ON N0L 1G0 • 519-268-7551",
-    "url": "where-to-buy.html?store=The%20Healthy%20Lifestyle%20Store&pin=86",
+    "url": "where-to-buy.html?store=The%20Healthy%20Lifestyle%20Store&pin=85",
     "search": "the healthy lifestyle store dorchester 4123 catherine street dorchester on n0l 1g0 n0l1g0 519-268-7551 store"
   },
   {
@@ -263,7 +263,7 @@ window.siteSearchStores = [
     "postal": "N5H 2R3",
     "phone": "519-765-4998",
     "info": "51681 College Line, Aylmer, ON N5H 2R3 • 519-765-4998",
-    "url": "where-to-buy.html?store=Hope%20Eco-Farm%20Store&pin=61",
+    "url": "where-to-buy.html?store=Hope%20Eco-Farm%20Store&pin=60",
     "search": "hope eco-farm store elgin county 51681 college line aylmer on n5h 2r3 n5h2r3 519-765-4998 store"
   },
   {
@@ -285,7 +285,7 @@ window.siteSearchStores = [
     "postal": "N0C 1C0",
     "phone": "(519) 922-3232",
     "info": "494611 Grey Road 2, Feversham, ON N0C 1C0 • (519) 922-3232",
-    "url": "where-to-buy.html?store=The%20Utopia%20Market&pin=97",
+    "url": "where-to-buy.html?store=The%20Utopia%20Market&pin=96",
     "search": "the utopia market feversham 494611 grey road 2 feversham on n0c 1c0 n0c1c0 (519) 922-3232 store"
   },
   {
@@ -307,7 +307,7 @@ window.siteSearchStores = [
     "postal": "N0C 1G0",
     "phone": "519-599-3451",
     "info": "235304 Grey County Road 13, Kimberley, ON N0C 1G0 • 519-599-3451",
-    "url": "where-to-buy.html?store=Kimberley%20General%20Store&pin=82",
+    "url": "where-to-buy.html?store=Kimberley%20General%20Store&pin=81",
     "search": "kimberley general store grey highlands 235304 grey county road 13 kimberley on n0c 1g0 n0c1g0 519-599-3451 store"
   },
   {
@@ -318,7 +318,7 @@ window.siteSearchStores = [
     "postal": "N7A 3X9",
     "phone": "519-671-4118",
     "info": "86252 Kintail Line, Goderich, ON N7A 3X9 • 519-671-4118",
-    "url": "where-to-buy.html?store=Coastal%20Coffee&pin=84",
+    "url": "where-to-buy.html?store=Coastal%20Coffee&pin=83",
     "search": "coastal coffee goderich 86252 kintail line goderich on n7a 3x9 n7a3x9 519-671-4118 store"
   },
   {
@@ -329,7 +329,7 @@ window.siteSearchStores = [
     "postal": "N7A 3X8",
     "phone": "519-524-0773",
     "info": "79988 Porters Hill Line, Goderich, ON N7A 3X8 • 519-524-0773",
-    "url": "where-to-buy.html?store=Maitland%20Market%20and%20Supply&pin=85",
+    "url": "where-to-buy.html?store=Maitland%20Market%20and%20Supply&pin=84",
     "search": "maitland market and supply goderich 79988 porters hill line goderich on n7a 3x8 n7a3x8 519-524-0773 store"
   },
   {
@@ -351,7 +351,7 @@ window.siteSearchStores = [
     "postal": "N1H 4G7",
     "phone": "519-831-0540",
     "info": "2 Gordon Street, Guelph, ON N1H 4G7 • 519-831-0540",
-    "url": "where-to-buy.html?store=Guelph%20Farmers'%20Market&pin=47",
+    "url": "where-to-buy.html?store=Guelph%20Farmers'%20Market&pin=46",
     "search": "guelph farmers' market guelph 2 gordon street guelph on n1h 4g7 n1h4g7 519-831-0540 store"
   },
   {
@@ -362,7 +362,7 @@ window.siteSearchStores = [
     "postal": "N1H 2N6",
     "phone": "519-823-8046",
     "info": "10 Paisley Street, Guelph, ON N1H 2N6 • 519-823-8046",
-    "url": "where-to-buy.html?store=Market%20Fresh&pin=39",
+    "url": "where-to-buy.html?store=Market%20Fresh&pin=38",
     "search": "market fresh guelph 10 paisley street guelph on n1h 2n6 n1h2n6 519-823-8046 store"
   },
   {
@@ -373,7 +373,7 @@ window.siteSearchStores = [
     "postal": "N1H 2T7",
     "phone": "(519) 821-2120",
     "info": "14 Commercial Street, Guelph, ON N1H 2T7 • (519) 821-2120",
-    "url": "where-to-buy.html?store=The%20Stone%20Store&pin=92",
+    "url": "where-to-buy.html?store=The%20Stone%20Store&pin=91",
     "search": "the stone store guelph 14 commercial street guelph on n1h 2t7 n1h2t7 (519) 821-2120 store"
   },
   {
@@ -439,7 +439,7 @@ window.siteSearchStores = [
     "postal": "N2Z 2Y2",
     "phone": "(226) 992-0500",
     "info": "737 Queen Street, Kincardine, ON N2Z 2Y2 • (226) 992-0500",
-    "url": "where-to-buy.html?store=Commonplace%20Market&pin=98",
+    "url": "where-to-buy.html?store=Commonplace%20Market&pin=97",
     "search": "commonplace market kincardine 737 queen street kincardine on n2z 2y2 n2z2y2 (226) 992-0500 store"
   },
   {
@@ -450,7 +450,7 @@ window.siteSearchStores = [
     "postal": "N2B 1Y4",
     "phone": "519-742-2626",
     "info": "25 Bruce Street, Kitchener, ON N2B 1Y4 • 519-742-2626",
-    "url": "where-to-buy.html?store=Fiddleheads%20Health%20And%20Nutrition&pin=44",
+    "url": "where-to-buy.html?store=Fiddleheads%20Health%20And%20Nutrition&pin=43",
     "search": "fiddleheads health and nutrition kitchener 25 bruce street kitchener on n2b 1y4 n2b1y4 519-742-2626 store"
   },
   {
@@ -483,7 +483,7 @@ window.siteSearchStores = [
     "postal": "N0B 2A0",
     "phone": "226-476-2541",
     "info": "5116 Ament Line, Linwood, ON N0B 2A0 • 226-476-2541",
-    "url": "where-to-buy.html?store=Pedros%20Mart%20Inc.&pin=42",
+    "url": "where-to-buy.html?store=Pedros%20Mart%20Inc.&pin=41",
     "search": "pedros mart inc. linwood 5116 ament line linwood on n0b 2a0 n0b2a0 226-476-2541 store"
   },
   {
@@ -494,7 +494,7 @@ window.siteSearchStores = [
     "postal": "N6C 3P7",
     "phone": "519-438-6306",
     "info": "176 Wortley Road, London, ON N6C 3P7 • 519-438-6306",
-    "url": "where-to-buy.html?store=Quarter%20Master%20Natural%20Foods&pin=90",
+    "url": "where-to-buy.html?store=Quarter%20Master%20Natural%20Foods&pin=89",
     "search": "quarter master natural foods london 176 wortley road london on n6c 3p7 n6c3p7 519-438-6306 store"
   },
   {
@@ -505,7 +505,7 @@ window.siteSearchStores = [
     "postal": "N5W 2X7",
     "phone": "519-800-3831",
     "info": "900 King Street, London, ON N5W 2X7 • 519-800-3831",
-    "url": "where-to-buy.html?store=Western%20Fair%20District%20Market&pin=46",
+    "url": "where-to-buy.html?store=Western%20Fair%20District%20Market&pin=45",
     "search": "western fair district market london 900 king street london on n5w 2x7 n5w2x7 519-800-3831 store"
   },
   {
@@ -516,7 +516,7 @@ window.siteSearchStores = [
     "postal": "N0G 2H0",
     "phone": "519-891-4888",
     "info": "760 Bruce Road 86, Lucknow, ON N0G 2H0 • 519-891-4888",
-    "url": "where-to-buy.html?store=Grassroots%20Wood%20Fired%20Pizza&pin=83",
+    "url": "where-to-buy.html?store=Grassroots%20Wood%20Fired%20Pizza&pin=82",
     "search": "grassroots wood fired pizza lucknow 760 bruce road 86 lucknow on n0g 2h0 n0g2h0 519-891-4888 store"
   },
   {
@@ -527,7 +527,7 @@ window.siteSearchStores = [
     "postal": "N6P 1P2",
     "phone": "519-859-7336",
     "info": "3437 Brigham Road, Delaware, ON N6P 1P2 • 519-859-7336",
-    "url": "where-to-buy.html?store=Arnold's%20family%20farm&pin=48",
+    "url": "where-to-buy.html?store=Arnold's%20family%20farm&pin=47",
     "search": "arnold's family farm middlesex centre 3437 brigham road delaware on n6p 1p2 n6p1p2 519-859-7336 store"
   },
   {
@@ -538,7 +538,7 @@ window.siteSearchStores = [
     "postal": "N0E 1K0",
     "phone": "519-484-9955",
     "info": "701 Mount Pleasant Road, Mount Pleasant, ON N0E 1K0 • 519-484-9955",
-    "url": "where-to-buy.html?store=The%20Windmill%20Country%20Market&pin=88",
+    "url": "where-to-buy.html?store=The%20Windmill%20Country%20Market&pin=87",
     "search": "the windmill country market mount pleasant 701 mount pleasant road mount pleasant on n0e 1k0 n0e1k0 519-484-9955 store"
   },
   {
@@ -549,7 +549,7 @@ window.siteSearchStores = [
     "postal": "L3X 1V6",
     "phone": "905-898-1844",
     "info": "16655 Yonge Street, Newmarket, ON L3X 1V6 • 905-898-1844",
-    "url": "where-to-buy.html?store=Nature's%20Emporium&pin=68",
+    "url": "where-to-buy.html?store=Nature's%20Emporium&pin=67",
     "search": "nature's emporium newmarket 16655 yonge street newmarket on l3x 1v6 l3x1v6 905-898-1844 store"
   },
   {
@@ -604,7 +604,7 @@ window.siteSearchStores = [
     "postal": "N0E 1G0",
     "phone": "(519) 875-4731",
     "info": "529 Fairground Road, Langton, ON N0E 1G0 • (519) 875-4731",
-    "url": "where-to-buy.html?store=Fairground%20General%20Store&pin=40",
+    "url": "where-to-buy.html?store=Fairground%20General%20Store&pin=39",
     "search": "fairground general store norfolk county 529 fairground road langton on n0e 1g0 n0e1g0 (519) 875-4731 store"
   },
   {
@@ -626,7 +626,7 @@ window.siteSearchStores = [
     "postal": "N0J 1P0",
     "phone": "(226) 325-4776",
     "info": "8 Stover Street North, Norwich, ON N0J 1P0 • (226) 325-4776",
-    "url": "where-to-buy.html?store=Inside%20U%20Wellness&pin=59",
+    "url": "where-to-buy.html?store=Inside%20U%20Wellness&pin=58",
     "search": "inside u wellness norwich 8 stover street north norwich on n0j 1p0 n0j1p0 (226) 325-4776 store"
   },
   {
@@ -637,7 +637,7 @@ window.siteSearchStores = [
     "postal": "L6M 2Y2",
     "phone": "(289) 856-8512",
     "info": "210 North Service Road West, Oakville, ON L6M 2Y2 • (289) 856-8512",
-    "url": "where-to-buy.html?store=Nature's%20Emporium&pin=69",
+    "url": "where-to-buy.html?store=Nature's%20Emporium&pin=68",
     "search": "nature's emporium oakville 210 north service road west oakville on l6m 2y2 l6m2y2 (289) 856-8512 store"
   },
   {
@@ -648,7 +648,7 @@ window.siteSearchStores = [
     "postal": "L9W 3J8",
     "phone": "(519) 941-8961",
     "info": "163 First Street, Unit A, Orangeville, ON L9W 3J8 • (519) 941-8961",
-    "url": "where-to-buy.html?store=Harmony%20Whole%20Foods%20Market&pin=91",
+    "url": "where-to-buy.html?store=Harmony%20Whole%20Foods%20Market&pin=90",
     "search": "harmony whole foods market orangeville 163 first street, unit a orangeville on l9w 3j8 l9w3j8 (519) 941-8961 store"
   },
   {
@@ -659,7 +659,7 @@ window.siteSearchStores = [
     "postal": "N4K 1L1",
     "phone": "226-568-3192",
     "info": "260 8th Street East, Owen Sound, ON N4K 1L1 • 226-568-3192",
-    "url": "where-to-buy.html?store=Stranks%20Family%20Farms&pin=95",
+    "url": "where-to-buy.html?store=Stranks%20Family%20Farms&pin=94",
     "search": "stranks family farms owen sound 260 8th street east owen sound on n4k 1l1 n4k1l1 226-568-3192 store"
   },
   {
@@ -681,7 +681,7 @@ window.siteSearchStores = [
     "postal": "N0K 1M0",
     "phone": "(519) 595-3727",
     "info": "55 Main Street South, Milverton, ON N0K 1M0 • (519) 595-3727",
-    "url": "where-to-buy.html?store=La%20Tienda%20Mexican%20Grocer%20%26%20Take-Out&pin=43",
+    "url": "where-to-buy.html?store=La%20Tienda%20Mexican%20Grocer%20%26%20Take-Out&pin=42",
     "search": "la tienda mexican grocer & take-out perth east 55 main street south milverton on n0k 1m0 n0k1m0 (519) 595-3727 store"
   },
   {
@@ -692,7 +692,7 @@ window.siteSearchStores = [
     "postal": "N0K 1L0",
     "phone": "(519) 595-4403",
     "info": "6979 Millbank Main Street, Millbank, ON N0K 1L0 • (519) 595-4403",
-    "url": "where-to-buy.html?store=Zehr's%20Country%20Market&pin=56",
+    "url": "where-to-buy.html?store=Zehr's%20Country%20Market&pin=55",
     "search": "zehr's country market perth east 6979 millbank main street millbank on n0k 1l0 n0k1l0 (519) 595-4403 store"
   },
   {
@@ -725,7 +725,7 @@ window.siteSearchStores = [
     "postal": "L2R 2P2",
     "phone": "(905) 685-8848",
     "info": "191 Welland Avenue, St. Catharines, ON L2R 2P2 • (905) 685-8848",
-    "url": "where-to-buy.html?store=The%20Peanut%20Mill%20Natural%20Foods%20Market&pin=55",
+    "url": "where-to-buy.html?store=The%20Peanut%20Mill%20Natural%20Foods%20Market&pin=54",
     "search": "the peanut mill natural foods market st. catharines 191 welland avenue st. catharines on l2r 2p2 l2r2p2 (905) 685-8848 store"
   },
   {
@@ -747,7 +747,7 @@ window.siteSearchStores = [
     "postal": "N5A 6S5",
     "phone": "(519) 271-0606",
     "info": "2785 Line 34, Stratford, ON N5A 6S5 • (519) 271-0606",
-    "url": "where-to-buy.html?store=The%20Wild%20Hog%20Country%20Market&pin=51",
+    "url": "where-to-buy.html?store=The%20Wild%20Hog%20Country%20Market&pin=50",
     "search": "the wild hog country market stratford 2785 line 34 stratford on n5a 6s5 n5a6s5 (519) 271-0606 store"
   },
   {
@@ -758,7 +758,7 @@ window.siteSearchStores = [
     "postal": "L8E 5J2",
     "phone": "(289) 649-0110",
     "info": "904 Highway 8, Stoney Creek (Hamilton), ON L8E 5J2 • (289) 649-0110",
-    "url": "where-to-buy.html?store=Farm%20Fresh%20Country%20Market&pin=87",
+    "url": "where-to-buy.html?store=Farm%20Fresh%20Country%20Market&pin=86",
     "search": "farm fresh country market stoney creek 904 highway 8 stoney creek (hamilton) on l8e 5j2 l8e5j2 (289) 649-0110 store"
   },
   {
@@ -773,17 +773,6 @@ window.siteSearchStores = [
     "search": "small scale farms thorold 13145 lundy's lane thorold on l2e 6s4 l2e6s4 (844) 769-7333 store"
   },
   {
-    "name": "Rinconcito Mexican Grocery",
-    "address": "1 Library Lane, Suite 103",
-    "city": "Tillsonburg",
-    "province": "ON",
-    "postal": "N4G 4W3",
-    "phone": "519-409-7770",
-    "info": "1 Library Lane, Suite 103, Tillsonburg, ON N4G 4W3 • 519-409-7770",
-    "url": "where-to-buy.html?store=Rinconcito%20Mexican%20Grocery",
-    "search": "rinconcito mexican grocery tillsonburg 1 library lane, suite 103 tillsonburg on n4g 4w3 n4g4w3 519-409-7770 store"
-  },
-  {
     "name": "The Country Table",
     "address": "2 Vance Drive",
     "city": "Tillsonburg",
@@ -791,19 +780,8 @@ window.siteSearchStores = [
     "postal": "N4G 4W9",
     "phone": "519-688-2662",
     "info": "2 Vance Drive, Tillsonburg, ON N4G 4W9 • 519-688-2662",
-    "url": "where-to-buy.html?store=The%20Country%20Table&pin=89",
+    "url": "where-to-buy.html?store=The%20Country%20Table&pin=88",
     "search": "the country table tillsonburg 2 vance drive tillsonburg on n4g 4w9 n4g4w9 519-688-2662 store"
-  },
-  {
-    "name": "4life Natural Foods",
-    "address": "210 Augusta Avenue",
-    "city": "Toronto",
-    "province": "ON",
-    "postal": "M5T 2L9",
-    "phone": "416-591-6844",
-    "info": "210 Augusta Avenue, Toronto, ON M5T 2L9 • 416-591-6844",
-    "url": "where-to-buy.html?store=4life%20Natural%20Foods&pin=38",
-    "search": "4life natural foods toronto 210 augusta avenue toronto on m5t 2l9 m5t2l9 416-591-6844 store"
   },
   {
     "name": "Fresh From The Farm (Schmucker's)",
@@ -813,7 +791,7 @@ window.siteSearchStores = [
     "postal": "M4J 3S1",
     "phone": "416-422-3276",
     "info": "350 Donlands Avenue, Toronto, ON M4J 3S1 • 416-422-3276",
-    "url": "where-to-buy.html?store=Fresh%20From%20The%20Farm%20(Schmucker's)&pin=45",
+    "url": "where-to-buy.html?store=Fresh%20From%20The%20Farm%20(Schmucker's)&pin=44",
     "search": "fresh from the farm (schmucker's) toronto 350 donlands avenue toronto on m4j 3s1 m4j3s1 416-422-3276 store"
   },
   {
@@ -824,7 +802,7 @@ window.siteSearchStores = [
     "postal": "M5J 0B7",
     "phone": "647-872-1157",
     "info": "110 Harbour Street, Unit 201, Toronto, ON M5J 0B7 • 647-872-1157",
-    "url": "where-to-buy.html?store=Nature's%20Emporium&pin=65",
+    "url": "where-to-buy.html?store=Nature's%20Emporium&pin=64",
     "search": "nature's emporium toronto 110 harbour street, unit 201 toronto on m5j 0b7 m5j0b7 647-872-1157 store"
   },
   {
@@ -835,7 +813,7 @@ window.siteSearchStores = [
     "postal": "L4L 0K8",
     "phone": "365-527-2466",
     "info": "8401 Weston Road, Woodbridge, ON L4L 0K8 • 365-527-2466",
-    "url": "where-to-buy.html?store=Nature's%20Emporium&pin=66",
+    "url": "where-to-buy.html?store=Nature's%20Emporium&pin=65",
     "search": "nature's emporium vaughan 8401 weston road woodbridge on l4l 0k8 l4l0k8 365-527-2466 store"
   },
   {
@@ -846,7 +824,7 @@ window.siteSearchStores = [
     "postal": "L6A 1C6",
     "phone": "905-553-5527",
     "info": "2535 Major Mackenzie Drive West, Maple, ON L6A 1C6 • 905-553-5527",
-    "url": "where-to-buy.html?store=Nature's%20Emporium&pin=67",
+    "url": "where-to-buy.html?store=Nature's%20Emporium&pin=66",
     "search": "nature's emporium vaughan 2535 major mackenzie drive west maple on l6a 1c6 l6a1c6 905-553-5527 store"
   },
   {
@@ -857,7 +835,7 @@ window.siteSearchStores = [
     "postal": "P0H 2M0",
     "phone": "705-594-9123",
     "info": "10444 Highway 17, Verner, ON P0H 2M0 • 705-594-9123",
-    "url": "where-to-buy.html?store=Granite%20Ridge%20Country%20Market&pin=64",
+    "url": "where-to-buy.html?store=Granite%20Ridge%20Country%20Market&pin=63",
     "search": "granite ridge country market verner 10444 highway 17 verner on p0h 2m0 p0h2m0 705-594-9123 store"
   },
   {
@@ -868,7 +846,7 @@ window.siteSearchStores = [
     "postal": "N0G 2V0",
     "phone": "",
     "info": "2562 Highway 9, RR3, Walkerton, ON N0G 2V0",
-    "url": "where-to-buy.html?store=Starseed%20Acres&pin=94",
+    "url": "where-to-buy.html?store=Starseed%20Acres&pin=93",
     "search": "starseed acres walkerton 2562 highway 9, rr3 walkerton on n0g 2v0 n0g2v0 store"
   },
   {
@@ -890,7 +868,7 @@ window.siteSearchStores = [
     "postal": "N2L 0A5",
     "phone": "519-741-1437",
     "info": "150 Caroline Street South, Waterloo, ON N2L 0A5 • 519-741-1437",
-    "url": "where-to-buy.html?store=Vincenzo's&pin=75",
+    "url": "where-to-buy.html?store=Vincenzo's&pin=74",
     "search": "vincenzo's waterloo 150 caroline street south waterloo on n2l 0a5 n2l0a5 519-741-1437 store"
   },
   {
@@ -901,7 +879,7 @@ window.siteSearchStores = [
     "postal": "N0G 1R0",
     "phone": "(519) 710-5702",
     "info": "394265 Concession 2, Durham, ON N0G 1R0 • (519) 710-5702",
-    "url": "where-to-buy.html?store=Wild%20Meadows%20Farm&pin=63",
+    "url": "where-to-buy.html?store=Wild%20Meadows%20Farm&pin=62",
     "search": "wild meadows farm west grey 394265 concession 2 durham on n0g 1r0 n0g1r0 (519) 710-5702 store"
   },
   {
@@ -912,7 +890,7 @@ window.siteSearchStores = [
     "postal": "N0B 2L0",
     "phone": "519-886-7576",
     "info": "1243 Erb's Road, St. Agatha, ON N0B 2L0 • 519-886-7576",
-    "url": "where-to-buy.html?store=Herrle's%20Country%20Farm%20Market&pin=52",
+    "url": "where-to-buy.html?store=Herrle's%20Country%20Farm%20Market&pin=51",
     "search": "herrle's country farm market wilmot 1243 erb's road st. agatha on n0b 2l0 n0b2l0 519-886-7576 store"
   },
   {
@@ -945,7 +923,7 @@ window.siteSearchStores = [
     "postal": "N4V 1C5",
     "phone": "(519) 290-5100",
     "info": "79 Montclair Drive, Woodstock, ON N4V 1C5 • (519) 290-5100",
-    "url": "where-to-buy.html?store=Inside%20U%20Wellness&pin=58",
+    "url": "where-to-buy.html?store=Inside%20U%20Wellness&pin=57",
     "search": "inside u wellness woodstock 79 montclair drive woodstock on n4v 1c5 n4v1c5 (519) 290-5100 store"
   },
   {
@@ -989,7 +967,7 @@ window.siteSearchStores = [
     "postal": "T2W 1G1",
     "phone": "(403) 768-2440",
     "info": "10233 Elbow Drive SW, Unit 350, Calgary, AB T2W 1G1 • (403) 768-2440",
-    "url": "where-to-buy.html?store=Amaranth%20Foods%20-%20Southland%20Market&pin=72",
+    "url": "where-to-buy.html?store=Amaranth%20Foods%20-%20Southland%20Market&pin=71",
     "search": "amaranth foods - southland market calgary 10233 elbow drive sw, unit 350 calgary ab t2w 1g1 t2w1g1 (403) 768-2440 store"
   },
   {
@@ -1000,7 +978,7 @@ window.siteSearchStores = [
     "postal": "T2Z 0G4",
     "phone": "(403) 253-2711",
     "info": "5222 130 Avenue SE, Calgary, AB T2Z 0G4 • (403) 253-2711",
-    "url": "where-to-buy.html?store=Amaranth%20Health%20-%20Supplement%20Boutique&pin=74",
+    "url": "where-to-buy.html?store=Amaranth%20Health%20-%20Supplement%20Boutique&pin=73",
     "search": "amaranth health - supplement boutique calgary 5222 130 avenue se calgary ab t2z 0g4 t2z0g4 (403) 253-2711 store"
   },
   {
@@ -1011,7 +989,7 @@ window.siteSearchStores = [
     "postal": "T3G 5G8",
     "phone": "(403) 547-6333",
     "info": "7 Arbour Lake Drive NW, Calgary, AB T3G 5G8 • (403) 547-6333",
-    "url": "where-to-buy.html?store=Amaranth%20Whole%20Foods%20Market%20-%20Arbour%20Lake%20Market&pin=71",
+    "url": "where-to-buy.html?store=Amaranth%20Whole%20Foods%20Market%20-%20Arbour%20Lake%20Market&pin=70",
     "search": "amaranth whole foods market - arbour lake market calgary 7 arbour lake drive nw calgary ab t3g 5g8 t3g5g8 (403) 547-6333 store"
   },
   {
@@ -1022,7 +1000,7 @@ window.siteSearchStores = [
     "postal": "T3M 2P2",
     "phone": "(403) 930-6363",
     "info": "3975 Market Street SE, Calgary, AB T3M 2P2 • (403) 930-6363",
-    "url": "where-to-buy.html?store=Community%20Natural%20Foods&pin=77",
+    "url": "where-to-buy.html?store=Community%20Natural%20Foods&pin=76",
     "search": "community natural foods calgary 3975 market street se calgary ab t3m 2p2 t3m2p2 (403) 930-6363 store"
   },
   {
@@ -1033,7 +1011,7 @@ window.siteSearchStores = [
     "postal": "T3C 0J2",
     "phone": "(403) 930-6363",
     "info": "1304 10 Avenue SW, Calgary, AB T3C 0J2 • (403) 930-6363",
-    "url": "where-to-buy.html?store=Community%20Natural%20Foods&pin=78",
+    "url": "where-to-buy.html?store=Community%20Natural%20Foods&pin=77",
     "search": "community natural foods calgary 1304 10 avenue sw calgary ab t3c 0j2 t3c0j2 (403) 930-6363 store"
   },
   {
@@ -1044,7 +1022,7 @@ window.siteSearchStores = [
     "postal": "T3G 4M4",
     "phone": "(403) 930-6363",
     "info": "850 Crowfoot Crescent NW, Calgary, AB T3G 4M4 • (403) 930-6363",
-    "url": "where-to-buy.html?store=Community%20Natural%20Foods&pin=79",
+    "url": "where-to-buy.html?store=Community%20Natural%20Foods&pin=78",
     "search": "community natural foods calgary 850 crowfoot crescent nw calgary ab t3g 4m4 t3g4m4 (403) 930-6363 store"
   },
   {
@@ -1055,7 +1033,7 @@ window.siteSearchStores = [
     "postal": "T2H 0B4",
     "phone": "(403) 930-6363",
     "info": "202 61 Avenue SW, Calgary, AB T2H 0B4 • (403) 930-6363",
-    "url": "where-to-buy.html?store=Community%20Natural%20Foods&pin=80",
+    "url": "where-to-buy.html?store=Community%20Natural%20Foods&pin=79",
     "search": "community natural foods calgary 202 61 avenue sw calgary ab t2h 0b4 t2h0b4 (403) 930-6363 store"
   },
   {
@@ -1066,7 +1044,7 @@ window.siteSearchStores = [
     "postal": "T6E 4E1",
     "phone": "(403) 930-6363",
     "info": "7917 104 Street NW, Edmonton, AB T6E 4E1 • (403) 930-6363",
-    "url": "where-to-buy.html?store=Community%20Natural%20Foods&pin=81",
+    "url": "where-to-buy.html?store=Community%20Natural%20Foods&pin=80",
     "search": "community natural foods edmonton 7917 104 street nw edmonton ab t6e 4e1 t6e4e1 (403) 930-6363 store"
   },
   {
@@ -1077,7 +1055,7 @@ window.siteSearchStores = [
     "postal": "T1S 1Z6",
     "phone": "(403) 938-0808",
     "info": "Unit 4, 500 Village Lane, Okotoks, AB T1S 1Z6 • (403) 938-0808",
-    "url": "where-to-buy.html?store=Okotoks%20Natural%20Foods&pin=76",
+    "url": "where-to-buy.html?store=Okotoks%20Natural%20Foods&pin=75",
     "search": "okotoks natural foods okotoks unit 4, 500 village lane okotoks ab t1s 1z6 t1s1z6 (403) 938-0808 store"
   },
   {
@@ -1088,7 +1066,7 @@ window.siteSearchStores = [
     "postal": "T8N 3X4",
     "phone": "(780) 651-7367",
     "info": "101 Riel Drive, St. Albert, AB T8N 3X4 • (780) 651-7367",
-    "url": "where-to-buy.html?store=Amaranth%20Foods%20-%20Enjoy%20Centre%20Market&pin=73",
+    "url": "where-to-buy.html?store=Amaranth%20Foods%20-%20Enjoy%20Centre%20Market&pin=72",
     "search": "amaranth foods - enjoy centre market st. albert 101 riel drive st. albert ab t8n 3x4 t8n3x4 (780) 651-7367 store"
   }
 ];
