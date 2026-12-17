@@ -4,69 +4,69 @@
 window.siteSearchStores = [
   {
     "name": "Sunrise",
-    "address": "Highway 3, Aylmer, ON N5H 2W1",
+    "address": "560 Talbot Street East",
     "city": "Aylmer",
     "province": "ON",
-    "postal": "N5H 2W1",
+    "postal": "N5H 2R1",
     "phone": "",
-    "info": "Highway 3, Aylmer, ON N5H 2W1",
+    "info": "560 Talbot Street East, Aylmer, ON N5H 2R1",
     "url": "where-to-buy.html?store=Sunrise",
-    "search": "sunrise highway 3, aylmer, on n5h 2w1 aylmer on n5h 2w1 n5h2w1 store"
+    "search": "sunrise aylmer 560 talbot street east aylmer on n5h 2r1 n5h2r1 store"
   },
   {
     "name": "Mennomex",
-    "address": "Highway 3, Aylmer, ON N5H 2W1",
+    "address": "49919 Talbot Line",
     "city": "Aylmer",
     "province": "ON",
-    "postal": "N5H 2W1",
+    "postal": "N5H 2R1",
     "phone": "",
-    "info": "Highway 3, Aylmer, ON N5H 2W1",
+    "info": "49919 Talbot Line, Aylmer, ON N5H 2R1",
     "url": "where-to-buy.html?store=Mennomex",
-    "search": "mennomex highway 3, aylmer, on n5h 2w1 aylmer on n5h 2w1 n5h2w1 store"
+    "search": "mennomex aylmer 49919 talbot line aylmer on n5h 2r1 n5h2r1 store"
   },
   {
     "name": "HB Market",
-    "address": "Talbot Street West, Aylmer, ON N5H 1J8",
+    "address": "300 Talbot Street West",
     "city": "Aylmer",
     "province": "ON",
-    "postal": "N5H 1J8",
+    "postal": "N5H 1K2",
     "phone": "",
-    "info": "Talbot Street West, Aylmer, ON N5H 1J8",
+    "info": "300 Talbot Street West, Aylmer, ON N5H 1K2",
     "url": "where-to-buy.html?store=HB%20Market",
-    "search": "hb market talbot street west, aylmer, on n5h 1j8 aylmer on n5h 1j8 n5h1j8 store"
+    "search": "hb market aylmer 300 talbot street west aylmer on n5h 1k2 n5h1k2 store"
   },
   {
     "name": "McKechnie Foods",
-    "address": "Raglan Street, Aylmer, ON N5H 1J8",
+    "address": "25 Raglan Street",
     "city": "Aylmer",
     "province": "ON",
-    "postal": "N5H 1J8",
+    "postal": "N5H 2H9",
     "phone": "",
-    "info": "Raglan Street, Aylmer, ON N5H 1J8",
+    "info": "25 Raglan Street, Aylmer, ON N5H 2H9",
     "url": "where-to-buy.html?store=McKechnie%20Foods",
-    "search": "mckechnie foods raglan street, aylmer, on n5h 1j8 aylmer on n5h 1j8 n5h1j8 store"
+    "search": "mckechnie foods aylmer 25 raglan street aylmer on n5h 2h9 n5h2h9 store"
   },
   {
     "name": "Studer's Variety",
-    "address": "John Street South, Aylmer, ON N5H 2C8",
+    "address": "350 John Street South",
     "city": "Aylmer",
     "province": "ON",
-    "postal": "N5H 2C8",
+    "postal": "N5H 2E2",
     "phone": "",
-    "info": "John Street South, Aylmer, ON N5H 2C8",
+    "info": "350 John Street South, Aylmer, ON N5H 2E2",
     "url": "where-to-buy.html?store=Studer's%20Variety",
-    "search": "studer's variety john street south, aylmer, on n5h 2c8 aylmer on n5h 2c8 n5h2c8 store"
+    "search": "studer's variety aylmer 350 john street south aylmer on n5h 2e2 n5h2e2 store"
   },
   {
     "name": "Goodness Me!",
-    "address": "Bayview Drive, Barrie, ON L4N 0M7",
+    "address": "79 Park Place Boulevard, Unit 2",
     "city": "Barrie",
     "province": "ON",
-    "postal": "L4N 0M7",
+    "postal": "L4N 6P4",
     "phone": "",
-    "info": "Bayview Drive, Barrie, ON L4N 0M7",
+    "info": "79 Park Place Boulevard, Unit 2, Barrie, ON L4N 6P4",
     "url": "where-to-buy.html?store=Goodness%20Me!",
-    "search": "goodness me! bayview drive, barrie, on l4n 0m7 barrie on l4n 0m7 l4n0m7 store"
+    "search": "goodness me! barrie 79 park place boulevard, unit 2 barrie on l4n 6p4 l4n6p4 store"
   },
   {
     "name": "Farm Little",
@@ -77,150 +77,150 @@ window.siteSearchStores = [
     "phone": "226-235-7141",
     "info": "37694 Mill Road, Bayfield, ON N0M 1G0 • 226-235-7141",
     "url": "where-to-buy.html?store=Farm%20Little",
-    "search": "farm little 37694 mill road bayfield on n0m 1g0 n0m1g0 226-235-7141 store"
+    "search": "farm little bayfield 37694 mill road bayfield on n0m 1g0 n0m1g0 226-235-7141 store"
   },
   {
     "name": "Kohli's Fresh Mart",
-    "address": "Heritage Line, Bayham, ON N0J 1Y0",
-    "city": "Bayham",
+    "address": "56302 Heritage Line",
+    "city": "Straffordville",
     "province": "ON",
     "postal": "N0J 1Y0",
     "phone": "",
-    "info": "Heritage Line, Bayham, ON N0J 1Y0",
+    "info": "56302 Heritage Line, Straffordville, ON N0J 1Y0",
     "url": "where-to-buy.html?store=Kohli's%20Fresh%20Mart",
-    "search": "kohli's fresh mart heritage line, bayham, on n0j 1y0 bayham on n0j 1y0 n0j1y0 store"
+    "search": "kohli's fresh mart bayham 56302 heritage line straffordville on n0j 1y0 n0j1y0 store"
   },
   {
     "name": "Pedros Mart Inc.",
-    "address": "Eden Line, Bayham, ON N0J 1H0",
-    "city": "Bayham",
+    "address": "56967 Eden Line",
+    "city": "Eden",
     "province": "ON",
     "postal": "N0J 1H0",
     "phone": "",
-    "info": "Eden Line, Bayham, ON N0J 1H0",
+    "info": "56967 Eden Line, Eden, ON N0J 1H0",
     "url": "where-to-buy.html?store=Pedros%20Mart%20Inc.",
-    "search": "pedros mart inc. eden line, bayham, on n0j 1h0 bayham on n0j 1h0 n0j1h0 store"
+    "search": "pedros mart inc. bayham 56967 eden line eden on n0j 1h0 n0j1h0 store"
   },
   {
     "name": "Browndale Farm and Market",
-    "address": "West Dumfries Road, ON N0B 1W0",
-    "city": "Brant County",
+    "address": "740 West Dumfries Road",
+    "city": "Paris",
     "province": "ON",
-    "postal": "N0B 1W0",
+    "postal": "N3L 3E2",
     "phone": "",
-    "info": "West Dumfries Road, ON N0B 1W0",
+    "info": "740 West Dumfries Road, Paris, ON N3L 3E2",
     "url": "where-to-buy.html?store=Browndale%20Farm%20and%20Market",
-    "search": "browndale farm and market west dumfries road, on n0b 1w0 brant county on n0b 1w0 n0b1w0 store"
+    "search": "browndale farm and market brant county 740 west dumfries road paris on n3l 3e2 n3l3e2 store"
   },
   {
     "name": "Chary Picker Country Market",
-    "address": "King Street S, ON N0E 1L0",
-    "city": "Brant County",
+    "address": "18 King Street South",
+    "city": "Oakland",
     "province": "ON",
     "postal": "N0E 1L0",
     "phone": "",
-    "info": "King Street S, ON N0E 1L0",
+    "info": "18 King Street South, Oakland, ON N0E 1L0",
     "url": "where-to-buy.html?store=Chary%20Picker%20Country%20Market",
-    "search": "chary picker country market king street s, on n0e 1l0 brant county on n0e 1l0 n0e1l0 store"
+    "search": "chary picker country market brant county 18 king street south oakland on n0e 1l0 n0e1l0 store"
   },
   {
     "name": "Fenwood Farm",
-    "address": "ON",
-    "city": "Brant County",
+    "address": "774 Sawmill Road",
+    "city": "Ancaster",
     "province": "ON",
-    "postal": "",
+    "postal": "L9G 3L1",
     "phone": "",
-    "info": "ON",
+    "info": "774 Sawmill Road, Ancaster, ON L9G 3L1",
     "url": "where-to-buy.html?store=Fenwood%20Farm",
-    "search": "fenwood farm on brant county on store"
+    "search": "fenwood farm brant county 774 sawmill road ancaster on l9g 3l1 l9g3l1 store"
   },
   {
     "name": "Goodness Me! Natural Food Market",
-    "address": "Edmondson Street, Brantford, ON N3R 7C5",
+    "address": "605 West Street",
     "city": "Brantford",
     "province": "ON",
     "postal": "N3R 7C5",
     "phone": "",
-    "info": "Edmondson Street, Brantford, ON N3R 7C5",
+    "info": "605 West Street, Brantford, ON N3R 7C5",
     "url": "where-to-buy.html?store=Goodness%20Me!%20Natural%20Food%20Market",
-    "search": "goodness me! natural food market edmondson street, brantford, on n3r 7c5 brantford on n3r 7c5 n3r7c5 store"
+    "search": "goodness me! natural food market brantford 605 west street brantford on n3r 7c5 n3r7c5 store"
   },
   {
     "name": "50 Pesos Kitchen & Food Truck",
-    "address": "Harvester Road, Burlington, ON L7L 4X8",
+    "address": "4055 Harvester Road, Unit 5",
     "city": "Burlington",
     "province": "ON",
-    "postal": "L7L 4X8",
+    "postal": "L7L 5Z7",
     "phone": "",
-    "info": "Harvester Road, Burlington, ON L7L 4X8",
+    "info": "4055 Harvester Road, Unit 5, Burlington, ON L7L 5Z7",
     "url": "where-to-buy.html?store=50%20Pesos%20Kitchen%20%26%20Food%20Truck",
-    "search": "50 pesos kitchen & food truck harvester road, burlington, on l7l 4x8 burlington on l7l 4x8 l7l4x8 store"
+    "search": "50 pesos kitchen & food truck burlington 4055 harvester road, unit 5 burlington on l7l 5z7 l7l5z7 store"
   },
   {
     "name": "Goodness Me! Natural Food Market",
-    "address": "Fairview Street, Burlington, ON L7R 2E3",
+    "address": "2300 Fairview Street",
     "city": "Burlington",
     "province": "ON",
-    "postal": "L7R 2E3",
+    "postal": "L7R 2E4",
     "phone": "",
-    "info": "Fairview Street, Burlington, ON L7R 2E3",
+    "info": "2300 Fairview Street, Burlington, ON L7R 2E4",
     "url": "where-to-buy.html?store=Goodness%20Me!%20Natural%20Food%20Market",
-    "search": "goodness me! natural food market fairview street, burlington, on l7r 2e3 burlington on l7r 2e3 l7r2e3 store"
+    "search": "goodness me! natural food market burlington 2300 fairview street burlington on l7r 2e4 l7r2e4 store"
   },
   {
     "name": "Nature's Emporium",
-    "address": "Itabashi Way, Burlington, ON L7M 4W8",
+    "address": "2180 Itabashi Way",
     "city": "Burlington",
     "province": "ON",
-    "postal": "L7M 4W8",
+    "postal": "L7M 5A5",
     "phone": "",
-    "info": "Itabashi Way, Burlington, ON L7M 4W8",
+    "info": "2180 Itabashi Way, Burlington, ON L7M 5A5",
     "url": "where-to-buy.html?store=Nature's%20Emporium",
-    "search": "nature's emporium itabashi way, burlington, on l7m 4w8 burlington on l7m 4w8 l7m4w8 store"
+    "search": "nature's emporium burlington 2180 itabashi way burlington on l7m 5a5 l7m5a5 store"
   },
   {
     "name": "Burkes Produce Market",
-    "address": "Sunset Road, Central Elgin, ON N5P 3S9",
-    "city": "Central Elgin",
+    "address": "6548 Sunset Road",
+    "city": "St. Thomas",
     "province": "ON",
-    "postal": "N5P 3S9",
+    "postal": "N5P 3S8",
     "phone": "",
-    "info": "Sunset Road, Central Elgin, ON N5P 3S9",
+    "info": "6548 Sunset Road, St. Thomas, ON N5P 3S8",
     "url": "where-to-buy.html?store=Burkes%20Produce%20Market",
-    "search": "burkes produce market sunset road, central elgin, on n5p 3s9 central elgin on n5p 3s9 n5p3s9 store"
+    "search": "burkes produce market central elgin 6548 sunset road st. thomas on n5p 3s8 n5p3s8 store"
   },
   {
     "name": "Howe Family Farm Market",
-    "address": "John Wise Line, Central Elgin, ON N5H 2R4",
-    "city": "Central Elgin",
+    "address": "48556 John Wise Line",
+    "city": "Aylmer",
     "province": "ON",
     "postal": "N5H 2R4",
     "phone": "",
-    "info": "John Wise Line, Central Elgin, ON N5H 2R4",
+    "info": "48556 John Wise Line, Aylmer, ON N5H 2R4",
     "url": "where-to-buy.html?store=Howe%20Family%20Farm%20Market",
-    "search": "howe family farm market john wise line, central elgin, on n5h 2r4 central elgin on n5h 2r4 n5h2r4 store"
+    "search": "howe family farm market central elgin 48556 john wise line aylmer on n5h 2r4 n5h2r4 store"
   },
   {
     "name": "Howe's Farm Market & Country Bakery",
-    "address": "Highbury Avenue, Central Elgin, ON N5P 0A5",
-    "city": "Central Elgin",
+    "address": "11143 Highbury Avenue South",
+    "city": "St. Thomas",
     "province": "ON",
-    "postal": "N5P 0A5",
+    "postal": "N5P 3T3",
     "phone": "",
-    "info": "Highbury Avenue, Central Elgin, ON N5P 0A5",
+    "info": "11143 Highbury Avenue South, St. Thomas, ON N5P 3T3",
     "url": "where-to-buy.html?store=Howe's%20Farm%20Market%20%26%20Country%20Bakery",
-    "search": "howe's farm market & country bakery highbury avenue, central elgin, on n5p 0a5 central elgin on n5p 0a5 n5p0a5 store"
+    "search": "howe's farm market & country bakery central elgin 11143 highbury avenue south st. thomas on n5p 3t3 n5p3t3 store"
   },
   {
     "name": "Gerrie's Farm Market Inc",
-    "address": "Colborne Street, Centre Wellington, ON N1M 0A1",
-    "city": "Centre Wellington",
+    "address": "7646 Colborne Street",
+    "city": "Elora",
     "province": "ON",
-    "postal": "N1M 0A1",
+    "postal": "N0B 1S0",
     "phone": "",
-    "info": "Colborne Street, Centre Wellington, ON N1M 0A1",
+    "info": "7646 Colborne Street, Elora, ON N0B 1S0",
     "url": "where-to-buy.html?store=Gerrie's%20Farm%20Market%20Inc",
-    "search": "gerrie's farm market inc colborne street, centre wellington, on n1m 0a1 centre wellington on n1m 0a1 n1m0a1 store"
+    "search": "gerrie's farm market inc centre wellington 7646 colborne street elora on n0b 1s0 n0b1s0 store"
   },
   {
     "name": "Misty Meadows Market",
@@ -231,51 +231,51 @@ window.siteSearchStores = [
     "phone": "(519) 323-4174",
     "info": "031006 Grey County Road 14, Conn, ON N0G 1N0 • (519) 323-4174",
     "url": "where-to-buy.html?store=Misty%20Meadows%20Market",
-    "search": "misty meadows market 031006 grey county road 14 conn on n0g 1n0 n0g1n0 (519) 323-4174 store"
+    "search": "misty meadows market conn 031006 grey county road 14 conn on n0g 1n0 n0g1n0 (519) 323-4174 store"
   },
   {
     "name": "Wholesome Pickins Market and Bakery",
-    "address": "Church Street, Delhi, ON N4B 1W3",
+    "address": "500 Church Street East",
     "city": "Delhi",
     "province": "ON",
-    "postal": "N4B 1W3",
+    "postal": "N4B 1V3",
     "phone": "",
-    "info": "Church Street, Delhi, ON N4B 1W3",
+    "info": "500 Church Street East, Delhi, ON N4B 1V3",
     "url": "where-to-buy.html?store=Wholesome%20Pickins%20Market%20and%20Bakery",
-    "search": "wholesome pickins market and bakery church street, delhi, on n4b 1w3 delhi on n4b 1w3 n4b1w3 store"
+    "search": "wholesome pickins market and bakery delhi 500 church street east delhi on n4b 1v3 n4b1v3 store"
   },
   {
     "name": "The Healthy Lifestyle Store",
-    "address": "Catherine Street, Dorchester, ON N0L 1G0",
+    "address": "4123 Catherine Street",
     "city": "Dorchester",
     "province": "ON",
     "postal": "N0L 1G0",
     "phone": "",
-    "info": "Catherine Street, Dorchester, ON N0L 1G0",
+    "info": "4123 Catherine Street, Dorchester, ON N0L 1G0",
     "url": "where-to-buy.html?store=The%20Healthy%20Lifestyle%20Store",
-    "search": "the healthy lifestyle store catherine street, dorchester, on n0l 1g0 dorchester on n0l 1g0 n0l1g0 store"
+    "search": "the healthy lifestyle store dorchester 4123 catherine street dorchester on n0l 1g0 n0l1g0 store"
   },
   {
     "name": "Hope Eco-Farm Store",
-    "address": "College Line, ON N0L 2J0",
-    "city": "Elgin County",
+    "address": "51681 College Line",
+    "city": "Aylmer",
     "province": "ON",
-    "postal": "N0L 2J0",
+    "postal": "N5H 2R3",
     "phone": "",
-    "info": "College Line, ON N0L 2J0",
+    "info": "51681 College Line, Aylmer, ON N5H 2R3",
     "url": "where-to-buy.html?store=Hope%20Eco-Farm%20Store",
-    "search": "hope eco-farm store college line, on n0l 2j0 elgin county on n0l 2j0 n0l2j0 store"
+    "search": "hope eco-farm store elgin county 51681 college line aylmer on n5h 2r3 n5h2r3 store"
   },
   {
     "name": "Mennomex",
-    "address": "Glencolin Line, ON N5H 3J1",
-    "city": "Elgin County",
+    "address": "10829 Imperial Road",
+    "city": "Aylmer",
     "province": "ON",
-    "postal": "N5H 3J1",
+    "postal": "N5H 2R3",
     "phone": "",
-    "info": "Glencolin Line, ON N5H 3J1",
+    "info": "10829 Imperial Road, Aylmer, ON N5H 2R3",
     "url": "where-to-buy.html?store=Mennomex",
-    "search": "mennomex glencolin line, on n5h 3j1 elgin county on n5h 3j1 n5h3j1 store"
+    "search": "mennomex elgin county 10829 imperial road aylmer on n5h 2r3 n5h2r3 store"
   },
   {
     "name": "The Utopia Market",
@@ -286,84 +286,84 @@ window.siteSearchStores = [
     "phone": "(519) 922-3232",
     "info": "494611 Grey Road 2, Feversham, ON N0C 1C0 • (519) 922-3232",
     "url": "where-to-buy.html?store=The%20Utopia%20Market",
-    "search": "the utopia market 494611 grey road 2 feversham on n0c 1c0 n0c1c0 (519) 922-3232 store"
+    "search": "the utopia market feversham 494611 grey road 2 feversham on n0c 1c0 n0c1c0 (519) 922-3232 store"
   },
   {
     "name": "Clyde's Country Market",
-    "address": "Grey Road 12, Grey Highlands, ON N0C 1H0",
-    "city": "Grey Highlands",
+    "address": "500512 Grey Road 12",
+    "city": "Markdale",
     "province": "ON",
     "postal": "N0C 1H0",
     "phone": "",
-    "info": "Grey Road 12, Grey Highlands, ON N0C 1H0",
+    "info": "500512 Grey Road 12, Markdale, ON N0C 1H0",
     "url": "where-to-buy.html?store=Clyde's%20Country%20Market",
-    "search": "clyde's country market grey road 12, grey highlands, on n0c 1h0 grey highlands on n0c 1h0 n0c1h0 store"
+    "search": "clyde's country market grey highlands 500512 grey road 12 markdale on n0c 1h0 n0c1h0 store"
   },
   {
     "name": "Kimberley General Store",
-    "address": "Grey Road 13, Grey Highlands, ON",
-    "city": "Grey Highlands",
+    "address": "235304 Grey County Road 13",
+    "city": "Kimberley",
     "province": "ON",
-    "postal": "",
+    "postal": "N0C 1G0",
     "phone": "",
-    "info": "Grey Road 13, Grey Highlands, ON",
+    "info": "235304 Grey County Road 13, Kimberley, ON N0C 1G0",
     "url": "where-to-buy.html?store=Kimberley%20General%20Store",
-    "search": "kimberley general store grey road 13, grey highlands, on grey highlands on store"
+    "search": "kimberley general store grey highlands 235304 grey county road 13 kimberley on n0c 1g0 n0c1g0 store"
   },
   {
     "name": "Coastal Coffee",
-    "address": "Kintail Line, Ashfield–Colborne–Wawanosh, ON N2Z 2X3",
+    "address": "86252 Kintail Line",
     "city": "Goderich",
     "province": "ON",
-    "postal": "N2Z 2X3",
+    "postal": "N7A 3X9",
     "phone": "",
-    "info": "Kintail Line, Ashfield–Colborne–Wawanosh, ON N2Z 2X3",
+    "info": "86252 Kintail Line, Goderich, ON N7A 3X9",
     "url": "where-to-buy.html?store=Coastal%20Coffee",
-    "search": "coastal coffee kintail line, ashfield–colborne–wawanosh, on n2z 2x3 goderich on n2z 2x3 n2z2x3 store"
+    "search": "coastal coffee goderich 86252 kintail line goderich on n7a 3x9 n7a3x9 store"
   },
   {
     "name": "Maitland Market and Supply",
-    "address": "Porter's Hill Line, Central Huron, ON N7A 3X8",
+    "address": "79988 Porters Hill Line",
     "city": "Goderich",
     "province": "ON",
     "postal": "N7A 3X8",
     "phone": "",
-    "info": "Porter's Hill Line, Central Huron, ON N7A 3X8",
+    "info": "79988 Porters Hill Line, Goderich, ON N7A 3X8",
     "url": "where-to-buy.html?store=Maitland%20Market%20and%20Supply",
-    "search": "maitland market and supply porter's hill line, central huron, on n7a 3x8 goderich on n7a 3x8 n7a3x8 store"
+    "search": "maitland market and supply goderich 79988 porters hill line goderich on n7a 3x8 n7a3x8 store"
   },
   {
     "name": "Goodness Me! Natural Food Market",
-    "address": "Wellington Street West, Guelph, ON N1H 3R9",
+    "address": "36 Wellington Street West",
     "city": "Guelph",
     "province": "ON",
     "postal": "N1H 3R9",
     "phone": "",
-    "info": "Wellington Street West, Guelph, ON N1H 3R9",
+    "info": "36 Wellington Street West, Guelph, ON N1H 3R9",
     "url": "where-to-buy.html?store=Goodness%20Me!%20Natural%20Food%20Market",
-    "search": "goodness me! natural food market wellington street west, guelph, on n1h 3r9 guelph on n1h 3r9 n1h3r9 store"
+    "search": "goodness me! natural food market guelph 36 wellington street west guelph on n1h 3r9 n1h3r9 store"
   },
   {
     "name": "Guelph Farmers' Market",
-    "address": "Wilson Street, Guelph, ON N1H 3A1",
+    "address": "2 Gordon Street",
     "city": "Guelph",
     "province": "ON",
-    "postal": "N1H 3A1",
+    "postal": "N1H 4G7",
     "phone": "",
-    "info": "Wilson Street, Guelph, ON N1H 3A1",
+    "info": "2 Gordon Street, Guelph, ON N1H 4G7",
     "url": "where-to-buy.html?store=Guelph%20Farmers'%20Market",
-    "search": "guelph farmers' market wilson street, guelph, on n1h 3a1 guelph on n1h 3a1 n1h3a1 store"
+    "search": "guelph farmers' market guelph 2 gordon street guelph on n1h 4g7 n1h4g7 store"
   },
   {
     "name": "Market Fresh",
-    "address": "Commercial Street, Guelph, ON N1H 2T7",
+    "address": "10 Paisley Street",
     "city": "Guelph",
     "province": "ON",
-    "postal": "N1H 2T7",
+    "postal": "N1H 2N6",
     "phone": "",
-    "info": "Commercial Street, Guelph, ON N1H 2T7",
+    "info": "10 Paisley Street, Guelph, ON N1H 2N6",
     "url": "where-to-buy.html?store=Market%20Fresh",
-    "search": "market fresh commercial street, guelph, on n1h 2t7 guelph on n1h 2t7 n1h2t7 store"
+    "search": "market fresh guelph 10 paisley street guelph on n1h 2n6 n1h2n6 store"
   },
   {
     "name": "The Stone Store",
@@ -374,62 +374,62 @@ window.siteSearchStores = [
     "phone": "(519) 821-2120",
     "info": "14 Commercial Street, Guelph, ON N1H 2T7 • (519) 821-2120",
     "url": "where-to-buy.html?store=The%20Stone%20Store",
-    "search": "the stone store 14 commercial street guelph on n1h 2t7 n1h2t7 (519) 821-2120 store"
+    "search": "the stone store guelph 14 commercial street guelph on n1h 2t7 n1h2t7 (519) 821-2120 store"
   },
   {
     "name": "Richardson's Farm and Market",
-    "address": "River Road, ON N1A 2W4",
-    "city": "Haldimand County",
+    "address": "131 River Road",
+    "city": "Dunnville",
     "province": "ON",
-    "postal": "N1A 2W4",
+    "postal": "N1A 2W3",
     "phone": "",
-    "info": "River Road, ON N1A 2W4",
+    "info": "131 River Road, Dunnville, ON N1A 2W3",
     "url": "where-to-buy.html?store=Richardson's%20Farm%20and%20Market",
-    "search": "richardson's farm and market river road, on n1a 2w4 haldimand county on n1a 2w4 n1a2w4 store"
+    "search": "richardson's farm and market haldimand county 131 river road dunnville on n1a 2w3 n1a2w3 store"
   },
   {
     "name": "Goodness Me! Natural Food Market",
-    "address": "Cedar Street, Hamilton, ON L8B 0E6",
+    "address": "74 Hamilton Street North",
+    "city": "Waterdown",
+    "province": "ON",
+    "postal": "L8B 0G8",
+    "phone": "",
+    "info": "74 Hamilton Street North, Waterdown, ON L8B 0G8",
+    "url": "where-to-buy.html?store=Goodness%20Me!%20Natural%20Food%20Market",
+    "search": "goodness me! natural food market hamilton 74 hamilton street north waterdown on l8b 0g8 l8b0g8 store"
+  },
+  {
+    "name": "Goodness Me! Natural Food Market",
+    "address": "176 Locke Street South",
     "city": "Hamilton",
     "province": "ON",
-    "postal": "L8B 0E6",
+    "postal": "L8P 4A9",
     "phone": "",
-    "info": "Cedar Street, Hamilton, ON L8B 0E6",
+    "info": "176 Locke Street South, Hamilton, ON L8P 4A9",
     "url": "where-to-buy.html?store=Goodness%20Me!%20Natural%20Food%20Market",
-    "search": "goodness me! natural food market cedar street, hamilton, on l8b 0e6 hamilton on l8b 0e6 l8b0e6 store"
+    "search": "goodness me! natural food market hamilton 176 locke street south hamilton on l8p 4a9 l8p4a9 store"
   },
   {
     "name": "Goodness Me! Natural Food Market",
-    "address": "Blanshard Street, Hamilton, ON L8P 4B3",
-    "city": "Hamilton",
-    "province": "ON",
-    "postal": "L8P 4B3",
-    "phone": "",
-    "info": "Blanshard Street, Hamilton, ON L8P 4B3",
-    "url": "where-to-buy.html?store=Goodness%20Me!%20Natural%20Food%20Market",
-    "search": "goodness me! natural food market blanshard street, hamilton, on l8p 4b3 hamilton on l8p 4b3 l8p4b3 store"
-  },
-  {
-    "name": "Goodness Me! Natural Food Market",
-    "address": "Lawson Street, Hamilton, ON L8V 4R5",
+    "address": "1000 Upper Gage Avenue",
     "city": "Hamilton",
     "province": "ON",
     "postal": "L8V 4R5",
     "phone": "",
-    "info": "Lawson Street, Hamilton, ON L8V 4R5",
+    "info": "1000 Upper Gage Avenue, Hamilton, ON L8V 4R5",
     "url": "where-to-buy.html?store=Goodness%20Me!%20Natural%20Food%20Market",
-    "search": "goodness me! natural food market lawson street, hamilton, on l8v 4r5 hamilton on l8v 4r5 l8v4r5 store"
+    "search": "goodness me! natural food market hamilton 1000 upper gage avenue hamilton on l8v 4r5 l8v4r5 store"
   },
   {
     "name": "Plan B Organic Farms",
-    "address": "Concession 5 West, Hamilton, ON N0B 1L0",
-    "city": "Hamilton",
+    "address": "1377 Concession 5 West",
+    "city": "Branchton",
     "province": "ON",
     "postal": "N0B 1L0",
     "phone": "",
-    "info": "Concession 5 West, Hamilton, ON N0B 1L0",
+    "info": "1377 Concession 5 West, Branchton, ON N0B 1L0",
     "url": "where-to-buy.html?store=Plan%20B%20Organic%20Farms",
-    "search": "plan b organic farms concession 5 west, hamilton, on n0b 1l0 hamilton on n0b 1l0 n0b1l0 store"
+    "search": "plan b organic farms hamilton 1377 concession 5 west branchton on n0b 1l0 n0b1l0 store"
   },
   {
     "name": "Commonplace Market",
@@ -440,205 +440,205 @@ window.siteSearchStores = [
     "phone": "(226) 992-0500",
     "info": "737 Queen Street, Kincardine, ON N2Z 2Y2 • (226) 992-0500",
     "url": "where-to-buy.html?store=Commonplace%20Market",
-    "search": "commonplace market 737 queen street kincardine on n2z 2y2 n2z2y2 (226) 992-0500 store"
+    "search": "commonplace market kincardine 737 queen street kincardine on n2z 2y2 n2z2y2 (226) 992-0500 store"
   },
   {
     "name": "Fiddleheads Health And Nutrition",
-    "address": "Conestoga Parkway, Kitchener, ON N2H 6K8",
+    "address": "25 Bruce Street",
     "city": "Kitchener",
     "province": "ON",
-    "postal": "N2H 6K8",
+    "postal": "N2B 1Y4",
     "phone": "",
-    "info": "Conestoga Parkway, Kitchener, ON N2H 6K8",
+    "info": "25 Bruce Street, Kitchener, ON N2B 1Y4",
     "url": "where-to-buy.html?store=Fiddleheads%20Health%20And%20Nutrition",
-    "search": "fiddleheads health and nutrition conestoga parkway, kitchener, on n2h 6k8 kitchener on n2h 6k8 n2h6k8 store"
+    "search": "fiddleheads health and nutrition kitchener 25 bruce street kitchener on n2b 1y4 n2b1y4 store"
   },
   {
     "name": "Grainharvest Breadhouse Inc",
-    "address": "Lorraine Avenue, Kitchener, ON N2B 3R3",
+    "address": "200 Lorraine Avenue, Unit 3",
     "city": "Kitchener",
     "province": "ON",
-    "postal": "N2B 3R3",
+    "postal": "N2B 3R5",
     "phone": "",
-    "info": "Lorraine Avenue, Kitchener, ON N2B 3R3",
+    "info": "200 Lorraine Avenue, Unit 3, Kitchener, ON N2B 3R5",
     "url": "where-to-buy.html?store=Grainharvest%20Breadhouse%20Inc",
-    "search": "grainharvest breadhouse inc lorraine avenue, kitchener, on n2b 3r3 kitchener on n2b 3r3 n2b3r3 store"
+    "search": "grainharvest breadhouse inc kitchener 200 lorraine avenue, unit 3 kitchener on n2b 3r5 n2b3r5 store"
   },
   {
     "name": "Kitchener Market",
-    "address": "Eby Street North, Kitchener, ON N2H 1A6",
+    "address": "300 King Street East",
     "city": "Kitchener",
     "province": "ON",
-    "postal": "N2H 1A6",
+    "postal": "N2G 2L3",
     "phone": "",
-    "info": "Eby Street North, Kitchener, ON N2H 1A6",
+    "info": "300 King Street East, Kitchener, ON N2G 2L3",
     "url": "where-to-buy.html?store=Kitchener%20Market",
-    "search": "kitchener market eby street north, kitchener, on n2h 1a6 kitchener on n2h 1a6 n2h1a6 store"
+    "search": "kitchener market kitchener 300 king street east kitchener on n2g 2l3 n2g2l3 store"
   },
   {
     "name": "Pedros Mart Inc.",
-    "address": "Ament Line, Wellesley, ON N0B 2A0",
+    "address": "5116 Ament Line",
     "city": "Linwood",
     "province": "ON",
     "postal": "N0B 2A0",
     "phone": "",
-    "info": "Ament Line, Wellesley, ON N0B 2A0",
+    "info": "5116 Ament Line, Linwood, ON N0B 2A0",
     "url": "where-to-buy.html?store=Pedros%20Mart%20Inc.",
-    "search": "pedros mart inc. ament line, wellesley, on n0b 2a0 linwood on n0b 2a0 n0b2a0 store"
+    "search": "pedros mart inc. linwood 5116 ament line linwood on n0b 2a0 n0b2a0 store"
   },
   {
     "name": "Quarter Master Natural Foods",
-    "address": "176 Wortley Rd, London, ON N6C 3P7",
+    "address": "176 Wortley Road",
     "city": "London",
     "province": "ON",
     "postal": "N6C 3P7",
     "phone": "",
-    "info": "176 Wortley Rd, London, ON N6C 3P7",
+    "info": "176 Wortley Road, London, ON N6C 3P7",
     "url": "where-to-buy.html?store=Quarter%20Master%20Natural%20Foods",
-    "search": "quarter master natural foods 176 wortley rd, london, on n6c 3p7 london on n6c 3p7 n6c3p7 store"
+    "search": "quarter master natural foods london 176 wortley road london on n6c 3p7 n6c3p7 store"
   },
   {
     "name": "Western Fair District Market",
-    "address": "Ontario Street, London, ON N5Y 5P8",
+    "address": "900 King Street",
     "city": "London",
     "province": "ON",
-    "postal": "N5Y 5P8",
+    "postal": "N5W 2X7",
     "phone": "",
-    "info": "Ontario Street, London, ON N5Y 5P8",
+    "info": "900 King Street, London, ON N5W 2X7",
     "url": "where-to-buy.html?store=Western%20Fair%20District%20Market",
-    "search": "western fair district market ontario street, london, on n5y 5p8 london on n5y 5p8 n5y5p8 store"
+    "search": "western fair district market london 900 king street london on n5w 2x7 n5w2x7 store"
   },
   {
     "name": "Grassroots Wood Fired Pizza",
-    "address": "County Road 86, Huron-Kinloss, ON N0G 0B0",
+    "address": "760 Bruce Road 86",
     "city": "Lucknow",
     "province": "ON",
-    "postal": "N0G 0B0",
+    "postal": "N0G 2H0",
     "phone": "",
-    "info": "County Road 86, Huron-Kinloss, ON N0G 0B0",
+    "info": "760 Bruce Road 86, Lucknow, ON N0G 2H0",
     "url": "where-to-buy.html?store=Grassroots%20Wood%20Fired%20Pizza",
-    "search": "grassroots wood fired pizza county road 86, huron-kinloss, on n0g 0b0 lucknow on n0g 0b0 n0g0b0 store"
+    "search": "grassroots wood fired pizza lucknow 760 bruce road 86 lucknow on n0g 2h0 n0g2h0 store"
   },
   {
     "name": "Arnold's family farm",
-    "address": "Brigham Road, Middlesex Centre, ON N0L 1E0",
-    "city": "Middlesex Centre",
+    "address": "3437 Brigham Road",
+    "city": "Delaware",
     "province": "ON",
-    "postal": "N0L 1E0",
+    "postal": "N6P 1P2",
     "phone": "",
-    "info": "Brigham Road, Middlesex Centre, ON N0L 1E0",
+    "info": "3437 Brigham Road, Delaware, ON N6P 1P2",
     "url": "where-to-buy.html?store=Arnold's%20family%20farm",
-    "search": "arnold's family farm brigham road, middlesex centre, on n0l 1e0 middlesex centre on n0l 1e0 n0l1e0 store"
+    "search": "arnold's family farm middlesex centre 3437 brigham road delaware on n6p 1p2 n6p1p2 store"
   },
   {
     "name": "The Windmill Country Market",
-    "address": "Burtch Road, Mount Pleasant, ON N0E 1K0",
+    "address": "701 Mount Pleasant Road",
     "city": "Mount Pleasant",
     "province": "ON",
     "postal": "N0E 1K0",
     "phone": "",
-    "info": "Burtch Road, Mount Pleasant, ON N0E 1K0",
+    "info": "701 Mount Pleasant Road, Mount Pleasant, ON N0E 1K0",
     "url": "where-to-buy.html?store=The%20Windmill%20Country%20Market",
-    "search": "the windmill country market burtch road, mount pleasant, on n0e 1k0 mount pleasant on n0e 1k0 n0e1k0 store"
+    "search": "the windmill country market mount pleasant 701 mount pleasant road mount pleasant on n0e 1k0 n0e1k0 store"
   },
   {
     "name": "Nature's Emporium",
-    "address": "Savage Road, Newmarket, ON L3X 1V6",
+    "address": "16655 Yonge Street",
     "city": "Newmarket",
     "province": "ON",
     "postal": "L3X 1V6",
     "phone": "",
-    "info": "Savage Road, Newmarket, ON L3X 1V6",
+    "info": "16655 Yonge Street, Newmarket, ON L3X 1V6",
     "url": "where-to-buy.html?store=Nature's%20Emporium",
-    "search": "nature's emporium savage road, newmarket, on l3x 1v6 newmarket on l3x 1v6 l3x1v6 store"
+    "search": "nature's emporium newmarket 16655 yonge street newmarket on l3x 1v6 l3x1v6 store"
   },
   {
     "name": "Busy Bee Gas & Convenience",
-    "address": "Highway 24, ON",
-    "city": "Norfolk County",
+    "address": "2084 Norfolk County Highway 59",
+    "city": "Walsingham",
     "province": "ON",
-    "postal": "",
+    "postal": "N0E 1X0",
     "phone": "",
-    "info": "Highway 24, ON",
+    "info": "2084 Norfolk County Highway 59, Walsingham, ON N0E 1X0",
     "url": "where-to-buy.html?store=Busy%20Bee%20Gas%20%26%20Convenience",
-    "search": "busy bee gas & convenience highway 24, on norfolk county on store"
+    "search": "busy bee gas & convenience norfolk county 2084 norfolk county highway 59 walsingham on n0e 1x0 n0e1x0 store"
   },
   {
     "name": "Canamex groceries",
-    "address": "Glen Meyer Road, ON",
-    "city": "Norfolk County",
+    "address": "8 Norfolk County Road 21",
+    "city": "Langton",
     "province": "ON",
-    "postal": "",
+    "postal": "N0E 1G0",
     "phone": "",
-    "info": "Glen Meyer Road, ON",
+    "info": "8 Norfolk County Road 21, Langton, ON N0E 1G0",
     "url": "where-to-buy.html?store=Canamex%20groceries",
-    "search": "canamex groceries glen meyer road, on norfolk county on store"
+    "search": "canamex groceries norfolk county 8 norfolk county road 21 langton on n0e 1g0 n0e1g0 store"
   },
   {
     "name": "Cider Keg Farm Market",
-    "address": "Highway 24 East Norfolk County, ON N0E 1W0",
-    "city": "Norfolk County",
+    "address": "1231 Norfolk County Highway 24 East",
+    "city": "Vittoria",
     "province": "ON",
     "postal": "N0E 1W0",
     "phone": "",
-    "info": "Highway 24 East Norfolk County, ON N0E 1W0",
+    "info": "1231 Norfolk County Highway 24 East, Vittoria, ON N0E 1W0",
     "url": "where-to-buy.html?store=Cider%20Keg%20Farm%20Market",
-    "search": "cider keg farm market highway 24 east norfolk county, on n0e 1w0 norfolk county on n0e 1w0 n0e1w0 store"
+    "search": "cider keg farm market norfolk county 1231 norfolk county highway 24 east vittoria on n0e 1w0 n0e1w0 store"
   },
   {
     "name": "D & E Family Farm Market",
-    "address": "Highway 19, ON N4G 2P7",
-    "city": "Norfolk County",
+    "address": "441 Norfolk County Highway 19",
+    "city": "Tillsonburg",
     "province": "ON",
-    "postal": "N4G 2P7",
+    "postal": "N0J 1H0",
     "phone": "",
-    "info": "Highway 19, ON N4G 2P7",
+    "info": "441 Norfolk County Highway 19, Tillsonburg, ON N0J 1H0",
     "url": "where-to-buy.html?store=D%20%26%20E%20Family%20Farm%20Market",
-    "search": "d & e family farm market highway 19, on n4g 2p7 norfolk county on n4g 2p7 n4g2p7 store"
+    "search": "d & e family farm market norfolk county 441 norfolk county highway 19 tillsonburg on n0j 1h0 n0j1h0 store"
   },
   {
     "name": "Fairground General Store",
-    "address": "Fairground Road, ON N0E 1C0",
-    "city": "Norfolk County",
+    "address": "529 Fairground Road",
+    "city": "Langton",
     "province": "ON",
-    "postal": "N0E 1C0",
+    "postal": "N0E 1G0",
     "phone": "",
-    "info": "Fairground Road, ON N0E 1C0",
+    "info": "529 Fairground Road, Langton, ON N0E 1G0",
     "url": "where-to-buy.html?store=Fairground%20General%20Store",
-    "search": "fairground general store fairground road, on n0e 1c0 norfolk county on n0e 1c0 n0e1c0 store"
+    "search": "fairground general store norfolk county 529 fairground road langton on n0e 1g0 n0e1g0 store"
   },
   {
     "name": "Liiman's Mercado Mexicano",
-    "address": "Wallace Avenue North, North Perth, ON N4W 1L7",
-    "city": "North Perth",
+    "address": "150 Wallace Avenue North",
+    "city": "Listowel",
     "province": "ON",
-    "postal": "N4W 1L7",
+    "postal": "N4W 1K7",
     "phone": "",
-    "info": "Wallace Avenue North, North Perth, ON N4W 1L7",
+    "info": "150 Wallace Avenue North, Listowel, ON N4W 1K7",
     "url": "where-to-buy.html?store=Liiman's%20Mercado%20Mexicano",
-    "search": "liiman's mercado mexicano wallace avenue north, north perth, on n4w 1l7 north perth on n4w 1l7 n4w1l7 store"
+    "search": "liiman's mercado mexicano north perth 150 wallace avenue north listowel on n4w 1k7 n4w1k7 store"
   },
   {
     "name": "Inside U Wellness",
-    "address": "Stover Street North, Norwich, ON N0J 1P0",
+    "address": "8 Stover Street North",
     "city": "Norwich",
     "province": "ON",
     "postal": "N0J 1P0",
     "phone": "",
-    "info": "Stover Street North, Norwich, ON N0J 1P0",
+    "info": "8 Stover Street North, Norwich, ON N0J 1P0",
     "url": "where-to-buy.html?store=Inside%20U%20Wellness",
-    "search": "inside u wellness stover street north, norwich, on n0j 1p0 norwich on n0j 1p0 n0j1p0 store"
+    "search": "inside u wellness norwich 8 stover street north norwich on n0j 1p0 n0j1p0 store"
   },
   {
     "name": "Nature's Emporium",
-    "address": "Dorval Drive, Oakville, ON L6M 2R7",
+    "address": "210 North Service Road West",
     "city": "Oakville",
     "province": "ON",
-    "postal": "L6M 2R7",
+    "postal": "L6M 2Y2",
     "phone": "",
-    "info": "Dorval Drive, Oakville, ON L6M 2R7",
+    "info": "210 North Service Road West, Oakville, ON L6M 2Y2",
     "url": "where-to-buy.html?store=Nature's%20Emporium",
-    "search": "nature's emporium dorval drive, oakville, on l6m 2r7 oakville on l6m 2r7 l6m2r7 store"
+    "search": "nature's emporium oakville 210 north service road west oakville on l6m 2y2 l6m2y2 store"
   },
   {
     "name": "Harmony Whole Foods Market",
@@ -649,7 +649,7 @@ window.siteSearchStores = [
     "phone": "(519) 941-8961",
     "info": "163 First Street, Unit A, Orangeville, ON L9W 3J8 • (519) 941-8961",
     "url": "where-to-buy.html?store=Harmony%20Whole%20Foods%20Market",
-    "search": "harmony whole foods market 163 first street, unit a orangeville on l9w 3j8 l9w3j8 (519) 941-8961 store"
+    "search": "harmony whole foods market orangeville 163 first street, unit a orangeville on l9w 3j8 l9w3j8 (519) 941-8961 store"
   },
   {
     "name": "Stranks Family Farms",
@@ -660,95 +660,95 @@ window.siteSearchStores = [
     "phone": "226-568-3192",
     "info": "260 8th Street East, Owen Sound, ON N4K 1L1 • 226-568-3192",
     "url": "where-to-buy.html?store=Stranks%20Family%20Farms",
-    "search": "stranks family farms 260 8th street east owen sound on n4k 1l1 n4k1l1 226-568-3192 store"
+    "search": "stranks family farms owen sound 260 8th street east owen sound on n4k 1l1 n4k1l1 226-568-3192 store"
   },
   {
     "name": "DeVries Fruit Farm",
-    "address": "Canboro Road, Pelham, ON L0S 1C0",
-    "city": "Pelham",
+    "address": "825 Canboro Road",
+    "city": "Fenwick",
     "province": "ON",
     "postal": "L0S 1C0",
     "phone": "",
-    "info": "Canboro Road, Pelham, ON L0S 1C0",
+    "info": "825 Canboro Road, Fenwick, ON L0S 1C0",
     "url": "where-to-buy.html?store=DeVries%20Fruit%20Farm",
-    "search": "devries fruit farm canboro road, pelham, on l0s 1c0 pelham on l0s 1c0 l0s1c0 store"
+    "search": "devries fruit farm pelham 825 canboro road fenwick on l0s 1c0 l0s1c0 store"
   },
   {
     "name": "La Tienda Mexican Grocer & Take-Out",
-    "address": "Main Street South, Perth East, ON N0K 1M0",
-    "city": "Perth East",
+    "address": "55 Main Street South",
+    "city": "Milverton",
     "province": "ON",
     "postal": "N0K 1M0",
     "phone": "",
-    "info": "Main Street South, Perth East, ON N0K 1M0",
+    "info": "55 Main Street South, Milverton, ON N0K 1M0",
     "url": "where-to-buy.html?store=La%20Tienda%20Mexican%20Grocer%20%26%20Take-Out",
-    "search": "la tienda mexican grocer & take-out main street south, perth east, on n0k 1m0 perth east on n0k 1m0 n0k1m0 store"
+    "search": "la tienda mexican grocer & take-out perth east 55 main street south milverton on n0k 1m0 n0k1m0 store"
   },
   {
     "name": "Zehr's Country Market",
-    "address": "Waterloo Street, Perth East, ON N0K 1L0",
-    "city": "Perth East",
+    "address": "6979 Millbank Main Street",
+    "city": "Millbank",
     "province": "ON",
     "postal": "N0K 1L0",
     "phone": "",
-    "info": "Waterloo Street, Perth East, ON N0K 1L0",
+    "info": "6979 Millbank Main Street, Millbank, ON N0K 1L0",
     "url": "where-to-buy.html?store=Zehr's%20Country%20Market",
-    "search": "zehr's country market waterloo street, perth east, on n0k 1l0 perth east on n0k 1l0 n0k1l0 store"
+    "search": "zehr's country market perth east 6979 millbank main street millbank on n0k 1l0 n0k1l0 store"
   },
   {
     "name": "Bre's Fresh Market",
-    "address": "Ostrander Road, South-West Oxford, ON N4G 4H1",
-    "city": "South-West Oxford",
+    "address": "224276 Ostrander Road",
+    "city": "Tillsonburg",
     "province": "ON",
     "postal": "N4G 4H1",
     "phone": "",
-    "info": "Ostrander Road, South-West Oxford, ON N4G 4H1",
+    "info": "224276 Ostrander Road, Tillsonburg, ON N4G 4H1",
     "url": "where-to-buy.html?store=Bre's%20Fresh%20Market",
-    "search": "bre's fresh market ostrander road, south-west oxford, on n4g 4h1 south-west oxford on n4g 4h1 n4g4h1 store"
+    "search": "bre's fresh market south-west oxford 224276 ostrander road tillsonburg on n4g 4h1 n4g4h1 store"
   },
   {
     "name": "Common Ground Market Farm and CSA",
-    "address": "John Wise Line, Southwold, ON N5R 3C6",
-    "city": "Southwold",
+    "address": "6986 Middle River Road",
+    "city": "St. Thomas",
     "province": "ON",
-    "postal": "N5R 3C6",
+    "postal": "N5P 3S9",
     "phone": "",
-    "info": "John Wise Line, Southwold, ON N5R 3C6",
+    "info": "6986 Middle River Road, St. Thomas, ON N5P 3S9",
     "url": "where-to-buy.html?store=Common%20Ground%20Market%20Farm%20and%20CSA",
-    "search": "common ground market farm and csa john wise line, southwold, on n5r 3c6 southwold on n5r 3c6 n5r3c6 store"
+    "search": "common ground market farm and csa southwold 6986 middle river road st. thomas on n5p 3s9 n5p3s9 store"
   },
   {
     "name": "The Peanut Mill Natural Foods Market",
-    "address": "Welland Avenue, St. Catharines, ON L2R 2P3",
+    "address": "191 Welland Avenue",
     "city": "St. Catharines",
     "province": "ON",
-    "postal": "L2R 2P3",
+    "postal": "L2R 2P2",
     "phone": "",
-    "info": "Welland Avenue, St. Catharines, ON L2R 2P3",
+    "info": "191 Welland Avenue, St. Catharines, ON L2R 2P2",
     "url": "where-to-buy.html?store=The%20Peanut%20Mill%20Natural%20Foods%20Market",
-    "search": "the peanut mill natural foods market welland avenue, st. catharines, on l2r 2p3 st. catharines on l2r 2p3 l2r2p3 store"
+    "search": "the peanut mill natural foods market st. catharines 191 welland avenue st. catharines on l2r 2p2 l2r2p2 store"
   },
   {
     "name": "Briwood Farm Market Inc",
-    "address": "Talbot Street, St. Thomas, ON N5R 5X2",
+    "address": "1030 Talbot Street",
     "city": "St. Thomas",
     "province": "ON",
-    "postal": "N5R 5X2",
+    "postal": "N5P 1G3",
     "phone": "",
-    "info": "Talbot Street, St. Thomas, ON N5R 5X2",
+    "info": "1030 Talbot Street, St. Thomas, ON N5P 1G3",
     "url": "where-to-buy.html?store=Briwood%20Farm%20Market%20Inc",
-    "search": "briwood farm market inc talbot street, st. thomas, on n5r 5x2 st. thomas on n5r 5x2 n5r5x2 store"
+    "search": "briwood farm market inc st. thomas 1030 talbot street st. thomas on n5p 1g3 n5p1g3 store"
   },
   {
     "name": "The Wild Hog Country Market",
-    "address": "Line 34 (Highway 7 & 8), Perth East, ON N5A 6S5",
+    "address": "2785 Line 34",
     "city": "Stratford",
     "province": "ON",
     "postal": "N5A 6S5",
     "phone": "",
-    "info": "Line 34 (Highway 7 & 8), Perth East, ON N5A 6S5",
+    "info": "2785 Line 34, Stratford, ON N5A 6S5",
     "url": "where-to-buy.html?store=The%20Wild%20Hog%20Country%20Market",
-    "search": "the wild hog country market line 34 (highway 7 & 8), perth east, on n5a 6s5 stratford on n5a 6s5 n5a6s5 store"
+    "search": "the wild hog country market stratford 2785 line 34 stratford on n5a 6s5 n5a6s5 store"
   },
   {
     "name": "Farm Fresh Country Market",
@@ -759,106 +759,106 @@ window.siteSearchStores = [
     "phone": "(289) 649-0110",
     "info": "904 Highway 8, Stoney Creek (Hamilton), ON L8E 5J2 • (289) 649-0110",
     "url": "where-to-buy.html?store=Farm%20Fresh%20Country%20Market",
-    "search": "farm fresh country market 904 highway 8 stoney creek (hamilton) on l8e 5j2 l8e5j2 (289) 649-0110 store"
+    "search": "farm fresh country market stoney creek 904 highway 8 stoney creek (hamilton) on l8e 5j2 l8e5j2 (289) 649-0110 store"
   },
   {
     "name": "Small Scale Farms",
-    "address": "Highway 20, Thorold, ON L2V 1A8",
+    "address": "13145 Lundy's Lane",
     "city": "Thorold",
     "province": "ON",
-    "postal": "L2V 1A8",
+    "postal": "L2E 6S4",
     "phone": "",
-    "info": "Highway 20, Thorold, ON L2V 1A8",
+    "info": "13145 Lundy's Lane, Thorold, ON L2E 6S4",
     "url": "where-to-buy.html?store=Small%20Scale%20Farms",
-    "search": "small scale farms highway 20, thorold, on l2v 1a8 thorold on l2v 1a8 l2v1a8 store"
+    "search": "small scale farms thorold 13145 lundy's lane thorold on l2e 6s4 l2e6s4 store"
   },
   {
     "name": "Rinconcito Mexican Grocery",
-    "address": "",
+    "address": "1 Library Lane, Suite 103",
     "city": "Tillsonburg",
     "province": "ON",
-    "postal": "",
+    "postal": "N4G 4W3",
     "phone": "",
-    "info": "Tillsonburg, ON",
+    "info": "1 Library Lane, Suite 103, Tillsonburg, ON N4G 4W3",
     "url": "where-to-buy.html?store=Rinconcito%20Mexican%20Grocery",
-    "search": "rinconcito mexican grocery tillsonburg on store"
+    "search": "rinconcito mexican grocery tillsonburg 1 library lane, suite 103 tillsonburg on n4g 4w3 n4g4w3 store"
   },
   {
     "name": "The Country Table",
-    "address": "Vance Drive, Tillsonburg, ON N4G 5K9",
+    "address": "2 Vance Drive",
     "city": "Tillsonburg",
     "province": "ON",
-    "postal": "N4G 5K9",
+    "postal": "N4G 4W9",
     "phone": "",
-    "info": "Vance Drive, Tillsonburg, ON N4G 5K9",
+    "info": "2 Vance Drive, Tillsonburg, ON N4G 4W9",
     "url": "where-to-buy.html?store=The%20Country%20Table",
-    "search": "the country table vance drive, tillsonburg, on n4g 5k9 tillsonburg on n4g 5k9 n4g5k9 store"
+    "search": "the country table tillsonburg 2 vance drive tillsonburg on n4g 4w9 n4g4w9 store"
   },
   {
     "name": "4life Natural Foods",
-    "address": "Augusta Avenue, Toronto, ON M5T 2L8",
+    "address": "210 Augusta Avenue",
     "city": "Toronto",
     "province": "ON",
-    "postal": "M5T 2L8",
+    "postal": "M5T 2L9",
     "phone": "",
-    "info": "Augusta Avenue, Toronto, ON M5T 2L8",
+    "info": "210 Augusta Avenue, Toronto, ON M5T 2L9",
     "url": "where-to-buy.html?store=4life%20Natural%20Foods",
-    "search": "4life natural foods augusta avenue, toronto, on m5t 2l8 toronto on m5t 2l8 m5t2l8 store"
+    "search": "4life natural foods toronto 210 augusta avenue toronto on m5t 2l9 m5t2l9 store"
   },
   {
     "name": "Fresh From The Farm (Schmucker's)",
-    "address": "Donlands Avenue, Toronto, ON M4J 3S1",
+    "address": "350 Donlands Avenue",
     "city": "Toronto",
     "province": "ON",
     "postal": "M4J 3S1",
     "phone": "",
-    "info": "Donlands Avenue, Toronto, ON M4J 3S1",
+    "info": "350 Donlands Avenue, Toronto, ON M4J 3S1",
     "url": "where-to-buy.html?store=Fresh%20From%20The%20Farm%20(Schmucker's)",
-    "search": "fresh from the farm (schmucker's) donlands avenue, toronto, on m4j 3s1 toronto on m4j 3s1 m4j3s1 store"
+    "search": "fresh from the farm (schmucker's) toronto 350 donlands avenue toronto on m4j 3s1 m4j3s1 store"
   },
   {
     "name": "Nature's Emporium",
-    "address": "Harbour Street, Toronto, ON M5J 0B6",
+    "address": "110 Harbour Street, Unit 201",
     "city": "Toronto",
     "province": "ON",
-    "postal": "M5J 0B6",
+    "postal": "M5J 0B7",
     "phone": "",
-    "info": "Harbour Street, Toronto, ON M5J 0B6",
+    "info": "110 Harbour Street, Unit 201, Toronto, ON M5J 0B7",
     "url": "where-to-buy.html?store=Nature's%20Emporium",
-    "search": "nature's emporium harbour street, toronto, on m5j 0b6 toronto on m5j 0b6 m5j0b6 store"
+    "search": "nature's emporium toronto 110 harbour street, unit 201 toronto on m5j 0b7 m5j0b7 store"
   },
   {
     "name": "Nature's Emporium",
-    "address": "Langstaff Road, Vaughan, ON L4L 9A8",
-    "city": "Vaughan",
+    "address": "8401 Weston Road",
+    "city": "Woodbridge",
     "province": "ON",
-    "postal": "L4L 9A8",
+    "postal": "L4L 0K8",
     "phone": "",
-    "info": "Langstaff Road, Vaughan, ON L4L 9A8",
+    "info": "8401 Weston Road, Woodbridge, ON L4L 0K8",
     "url": "where-to-buy.html?store=Nature's%20Emporium",
-    "search": "nature's emporium langstaff road, vaughan, on l4l 9a8 vaughan on l4l 9a8 l4l9a8 store"
+    "search": "nature's emporium vaughan 8401 weston road woodbridge on l4l 0k8 l4l0k8 store"
   },
   {
     "name": "Nature's Emporium",
-    "address": "Netherford Road, Vaughan, ON L6A 1G5",
-    "city": "Vaughan",
+    "address": "2535 Major Mackenzie Drive West",
+    "city": "Maple",
     "province": "ON",
-    "postal": "L6A 1G5",
+    "postal": "L6A 1C6",
     "phone": "",
-    "info": "Netherford Road, Vaughan, ON L6A 1G5",
+    "info": "2535 Major Mackenzie Drive West, Maple, ON L6A 1C6",
     "url": "where-to-buy.html?store=Nature's%20Emporium",
-    "search": "nature's emporium netherford road, vaughan, on l6a 1g5 vaughan on l6a 1g5 l6a1g5 store"
+    "search": "nature's emporium vaughan 2535 major mackenzie drive west maple on l6a 1c6 l6a1c6 store"
   },
   {
     "name": "Granite Ridge Country Market",
-    "address": "Highway 17, Verner, ON P0H 2M0",
+    "address": "10444 Highway 17",
     "city": "Verner",
     "province": "ON",
     "postal": "P0H 2M0",
     "phone": "",
-    "info": "Highway 17, Verner, ON P0H 2M0",
+    "info": "10444 Highway 17, Verner, ON P0H 2M0",
     "url": "where-to-buy.html?store=Granite%20Ridge%20Country%20Market",
-    "search": "granite ridge country market highway 17, verner, on p0h 2m0 verner on p0h 2m0 p0h2m0 store"
+    "search": "granite ridge country market verner 10444 highway 17 verner on p0h 2m0 p0h2m0 store"
   },
   {
     "name": "Starseed Acres",
@@ -869,226 +869,226 @@ window.siteSearchStores = [
     "phone": "",
     "info": "2562 Highway 9, RR3, Walkerton, ON N0G 2V0",
     "url": "where-to-buy.html?store=Starseed%20Acres",
-    "search": "starseed acres 2562 highway 9, rr3 walkerton on n0g 2v0 n0g2v0 store"
+    "search": "starseed acres walkerton 2562 highway 9, rr3 walkerton on n0g 2v0 n0g2v0 store"
   },
   {
     "name": "Goodness Me! Natural Food Market",
-    "address": "Waterloo, ON N2T 2Y1",
+    "address": "668 Erb Street West",
     "city": "Waterloo",
     "province": "ON",
-    "postal": "N2T 2Y1",
+    "postal": "N2T 2Z7",
     "phone": "",
-    "info": "Waterloo, ON N2T 2Y1",
+    "info": "668 Erb Street West, Waterloo, ON N2T 2Z7",
     "url": "where-to-buy.html?store=Goodness%20Me!%20Natural%20Food%20Market",
-    "search": "goodness me! natural food market waterloo, on n2t 2y1 waterloo on n2t 2y1 n2t2y1 store"
+    "search": "goodness me! natural food market waterloo 668 erb street west waterloo on n2t 2z7 n2t2z7 store"
   },
   {
     "name": "Vincenzo's",
-    "address": "Caroline Street South, Waterloo, ON N2L 0A5",
+    "address": "150 Caroline Street South",
     "city": "Waterloo",
     "province": "ON",
     "postal": "N2L 0A5",
     "phone": "",
-    "info": "Caroline Street South, Waterloo, ON N2L 0A5",
+    "info": "150 Caroline Street South, Waterloo, ON N2L 0A5",
     "url": "where-to-buy.html?store=Vincenzo's",
-    "search": "vincenzo's caroline street south, waterloo, on n2l 0a5 waterloo on n2l 0a5 n2l0a5 store"
+    "search": "vincenzo's waterloo 150 caroline street south waterloo on n2l 0a5 n2l0a5 store"
   },
   {
     "name": "Wild Meadows Farm",
-    "address": "Concession 2, West Grey, ON",
-    "city": "West Grey",
+    "address": "394265 Concession 2",
+    "city": "Durham",
     "province": "ON",
-    "postal": "",
+    "postal": "N0G 1R0",
     "phone": "",
-    "info": "Concession 2, West Grey, ON",
+    "info": "394265 Concession 2, Durham, ON N0G 1R0",
     "url": "where-to-buy.html?store=Wild%20Meadows%20Farm",
-    "search": "wild meadows farm concession 2, west grey, on west grey on store"
+    "search": "wild meadows farm west grey 394265 concession 2 durham on n0g 1r0 n0g1r0 store"
   },
   {
     "name": "Herrle's Country Farm Market",
-    "address": "Erb's Road, Wilmot, ON N2V 0B5",
-    "city": "Wilmot",
-    "province": "ON",
-    "postal": "N2V 0B5",
-    "phone": "",
-    "info": "Erb's Road, Wilmot, ON N2V 0B5",
-    "url": "where-to-buy.html?store=Herrle's%20Country%20Farm%20Market",
-    "search": "herrle's country farm market erb's road, wilmot, on n2v 0b5 wilmot on n2v 0b5 n2v0b5 store"
-  },
-  {
-    "name": "Pfenning's Organic & More",
-    "address": "Erb's Road, Wilmot, ON N0B 2L0",
-    "city": "Wilmot",
+    "address": "1243 Erb's Road",
+    "city": "St. Agatha",
     "province": "ON",
     "postal": "N0B 2L0",
     "phone": "",
-    "info": "Erb's Road, Wilmot, ON N0B 2L0",
+    "info": "1243 Erb's Road, St. Agatha, ON N0B 2L0",
+    "url": "where-to-buy.html?store=Herrle's%20Country%20Farm%20Market",
+    "search": "herrle's country farm market wilmot 1243 erb's road st. agatha on n0b 2l0 n0b2l0 store"
+  },
+  {
+    "name": "Pfenning's Organic & More",
+    "address": "1760 Erb's Road West",
+    "city": "St. Agatha",
+    "province": "ON",
+    "postal": "N0B 2L0",
+    "phone": "",
+    "info": "1760 Erb's Road West, St. Agatha, ON N0B 2L0",
     "url": "where-to-buy.html?store=Pfenning's%20Organic%20%26%20More",
-    "search": "pfenning's organic & more erb's road, wilmot, on n0b 2l0 wilmot on n0b 2l0 n0b2l0 store"
+    "search": "pfenning's organic & more wilmot 1760 erb's road west st. agatha on n0b 2l0 n0b2l0 store"
   },
   {
     "name": "The Sustainable Market & Brookfront Farms",
-    "address": "Bridge Street, Wilmot, ON N0B 2E0",
-    "city": "Wilmot",
+    "address": "2053 Bridge Street",
+    "city": "New Dundee",
     "province": "ON",
     "postal": "N0B 2E0",
     "phone": "",
-    "info": "Bridge Street, Wilmot, ON N0B 2E0",
+    "info": "2053 Bridge Street, New Dundee, ON N0B 2E0",
     "url": "where-to-buy.html?store=The%20Sustainable%20Market%20%26%20Brookfront%20Farms",
-    "search": "the sustainable market & brookfront farms bridge street, wilmot, on n0b 2e0 wilmot on n0b 2e0 n0b2e0 store"
+    "search": "the sustainable market & brookfront farms wilmot 2053 bridge street new dundee on n0b 2e0 n0b2e0 store"
   },
   {
     "name": "Inside U Wellness",
-    "address": "Montclair Drive, Woodstock, ON N4S 9A2",
+    "address": "79 Montclair Drive",
     "city": "Woodstock",
     "province": "ON",
-    "postal": "N4S 9A2",
+    "postal": "N4V 1C5",
     "phone": "",
-    "info": "Montclair Drive, Woodstock, ON N4S 9A2",
+    "info": "79 Montclair Drive, Woodstock, ON N4V 1C5",
     "url": "where-to-buy.html?store=Inside%20U%20Wellness",
-    "search": "inside u wellness montclair drive, woodstock, on n4s 9a2 woodstock on n4s 9a2 n4s9a2 store"
+    "search": "inside u wellness woodstock 79 montclair drive woodstock on n4v 1c5 n4v1c5 store"
   },
   {
     "name": "Woodstock Farmers Market",
-    "address": "Nellis Street, Woodstock, ON N4S 0A5",
+    "address": "875 Nellis Street",
     "city": "Woodstock",
     "province": "ON",
-    "postal": "N4S 0A5",
+    "postal": "N4S 4C6",
     "phone": "",
-    "info": "Nellis Street, Woodstock, ON N4S 0A5",
+    "info": "875 Nellis Street, Woodstock, ON N4S 4C6",
     "url": "where-to-buy.html?store=Woodstock%20Farmers%20Market",
-    "search": "woodstock farmers market nellis street, woodstock, on n4s 0a5 woodstock on n4s 0a5 n4s0a5 store"
+    "search": "woodstock farmers market woodstock 875 nellis street woodstock on n4s 4c6 n4s4c6 store"
   },
   {
     "name": "Your Farm Market - Woodstock",
-    "address": "Peel Street, Woodstock, ON N4S 6Y9",
+    "address": "39 Young Street",
     "city": "Woodstock",
     "province": "ON",
-    "postal": "N4S 6Y9",
+    "postal": "N4S 3L6",
     "phone": "",
-    "info": "Peel Street, Woodstock, ON N4S 6Y9",
+    "info": "39 Young Street, Woodstock, ON N4S 3L6",
     "url": "where-to-buy.html?store=Your%20Farm%20Market%20-%20Woodstock",
-    "search": "your farm market - woodstock peel street, woodstock, on n4s 6y9 woodstock on n4s 6y9 n4s6y9 store"
+    "search": "your farm market - woodstock woodstock 39 young street woodstock on n4s 3l6 n4s3l6 store"
   },
   {
-    "name": "Turners Farm Market",
-    "address": "Road 68, Zorra, ON N5C 1M1",
-    "city": "Zorra",
+    "name": "Your Farm Market - Woodstock",
+    "address": "39 Young Street",
+    "city": "Woodstock",
     "province": "ON",
-    "postal": "N5C 1M1",
+    "postal": "N4S 3L6",
     "phone": "",
-    "info": "Road 68, Zorra, ON N5C 1M1",
+    "info": "39 Young Street, Woodstock, ON N4S 3L6",
     "url": "where-to-buy.html?store=Turners%20Farm%20Market",
-    "search": "turners farm market road 68, zorra, on n5c 1m1 zorra on n5c 1m1 n5c1m1 store"
+    "search": "your farm market - woodstock woodstock 39 young street woodstock on n4s 3l6 n4s3l6 store"
   },
   {
     "name": "Amaranth Foods - Southland Market",
-    "address": "Southland Drive SW, Calgary, AB T2W 0J9",
+    "address": "10233 Elbow Drive SW, Unit 350",
     "city": "Calgary",
     "province": "AB",
-    "postal": "T2W 0J9",
+    "postal": "T2W 1G1",
     "phone": "",
-    "info": "Southland Drive SW, Calgary, AB T2W 0J9",
+    "info": "10233 Elbow Drive SW, Unit 350, Calgary, AB T2W 1G1",
     "url": "where-to-buy.html?store=Amaranth%20Foods%20-%20Southland%20Market",
-    "search": "amaranth foods - southland market southland drive sw, calgary, ab t2w 0j9 calgary ab t2w 0j9 t2w0j9 store"
+    "search": "amaranth foods - southland market calgary 10233 elbow drive sw, unit 350 calgary ab t2w 1g1 t2w1g1 store"
   },
   {
     "name": "Amaranth Health - Supplement Boutique",
-    "address": "130 Avenue SE, Calgary, AB T2Z 0G4",
+    "address": "5222 130 Avenue SE",
     "city": "Calgary",
     "province": "AB",
     "postal": "T2Z 0G4",
     "phone": "",
-    "info": "130 Avenue SE, Calgary, AB T2Z 0G4",
+    "info": "5222 130 Avenue SE, Calgary, AB T2Z 0G4",
     "url": "where-to-buy.html?store=Amaranth%20Health%20-%20Supplement%20Boutique",
-    "search": "amaranth health - supplement boutique 130 avenue se, calgary, ab t2z 0g4 calgary ab t2z 0g4 t2z0g4 store"
+    "search": "amaranth health - supplement boutique calgary 5222 130 avenue se calgary ab t2z 0g4 t2z0g4 store"
   },
   {
     "name": "Amaranth Whole Foods Market - Arbour Lake Market",
-    "address": "Arbour Lake Drive NW, Calgary, AB T3G 5G8",
+    "address": "7 Arbour Lake Drive NW",
     "city": "Calgary",
     "province": "AB",
     "postal": "T3G 5G8",
     "phone": "",
-    "info": "Arbour Lake Drive NW, Calgary, AB T3G 5G8",
+    "info": "7 Arbour Lake Drive NW, Calgary, AB T3G 5G8",
     "url": "where-to-buy.html?store=Amaranth%20Whole%20Foods%20Market%20-%20Arbour%20Lake%20Market",
-    "search": "amaranth whole foods market - arbour lake market arbour lake drive nw, calgary, ab t3g 5g8 calgary ab t3g 5g8 t3g5g8 store"
+    "search": "amaranth whole foods market - arbour lake market calgary 7 arbour lake drive nw calgary ab t3g 5g8 t3g5g8 store"
   },
   {
     "name": "Community Natural Foods",
-    "address": "Market Street SE, Calgary, AB T3M 1M4",
+    "address": "3975 Market Street SE",
     "city": "Calgary",
     "province": "AB",
-    "postal": "T3M 1M4",
+    "postal": "T3M 2P2",
     "phone": "",
-    "info": "Market Street SE, Calgary, AB T3M 1M4",
+    "info": "3975 Market Street SE, Calgary, AB T3M 2P2",
     "url": "where-to-buy.html?store=Community%20Natural%20Foods",
-    "search": "community natural foods market street se, calgary, ab t3m 1m4 calgary ab t3m 1m4 t3m1m4 store"
+    "search": "community natural foods calgary 3975 market street se calgary ab t3m 2p2 t3m2p2 store"
   },
   {
     "name": "Community Natural Foods",
-    "address": "10 Avenue SW, Calgary, AB T3C 3P9",
+    "address": "1304 10 Avenue SW",
     "city": "Calgary",
     "province": "AB",
-    "postal": "T3C 3P9",
+    "postal": "T3C 0J2",
     "phone": "",
-    "info": "10 Avenue SW, Calgary, AB T3C 3P9",
+    "info": "1304 10 Avenue SW, Calgary, AB T3C 0J2",
     "url": "where-to-buy.html?store=Community%20Natural%20Foods",
-    "search": "community natural foods 10 avenue sw, calgary, ab t3c 3p9 calgary ab t3c 3p9 t3c3p9 store"
+    "search": "community natural foods calgary 1304 10 avenue sw calgary ab t3c 0j2 t3c0j2 store"
   },
   {
     "name": "Community Natural Foods",
-    "address": "Crowfoot Way NW, Calgary, AB T3G 4M4",
+    "address": "850 Crowfoot Crescent NW",
     "city": "Calgary",
     "province": "AB",
     "postal": "T3G 4M4",
     "phone": "",
-    "info": "Crowfoot Way NW, Calgary, AB T3G 4M4",
+    "info": "850 Crowfoot Crescent NW, Calgary, AB T3G 4M4",
     "url": "where-to-buy.html?store=Community%20Natural%20Foods",
-    "search": "community natural foods crowfoot way nw, calgary, ab t3g 4m4 calgary ab t3g 4m4 t3g4m4 store"
+    "search": "community natural foods calgary 850 crowfoot crescent nw calgary ab t3g 4m4 t3g4m4 store"
   },
   {
     "name": "Community Natural Foods",
-    "address": "61 Avenue SW, Calgary, AB T2H 0B3",
+    "address": "202 61 Avenue SW",
     "city": "Calgary",
     "province": "AB",
-    "postal": "T2H 0B3",
+    "postal": "T2H 0B4",
     "phone": "",
-    "info": "61 Avenue SW, Calgary, AB T2H 0B3",
+    "info": "202 61 Avenue SW, Calgary, AB T2H 0B4",
     "url": "where-to-buy.html?store=Community%20Natural%20Foods",
-    "search": "community natural foods 61 avenue sw, calgary, ab t2h 0b3 calgary ab t2h 0b3 t2h0b3 store"
+    "search": "community natural foods calgary 202 61 avenue sw calgary ab t2h 0b4 t2h0b4 store"
   },
   {
     "name": "Community Natural Foods",
-    "address": "80 Avenue NW, Edmonton, AB T6E 4E1",
+    "address": "7917 104 Street NW",
     "city": "Edmonton",
     "province": "AB",
     "postal": "T6E 4E1",
     "phone": "",
-    "info": "80 Avenue NW, Edmonton, AB T6E 4E1",
+    "info": "7917 104 Street NW, Edmonton, AB T6E 4E1",
     "url": "where-to-buy.html?store=Community%20Natural%20Foods",
-    "search": "community natural foods 80 avenue nw, edmonton, ab t6e 4e1 edmonton ab t6e 4e1 t6e4e1 store"
+    "search": "community natural foods edmonton 7917 104 street nw edmonton ab t6e 4e1 t6e4e1 store"
   },
   {
     "name": "Okotoks Natural Foods",
-    "address": "Village Avenue, Okotoks, AB T1S 2N7",
+    "address": "Unit 4, 500 Village Lane",
     "city": "Okotoks",
     "province": "AB",
-    "postal": "T1S 2N7",
+    "postal": "T1S 1Z6",
     "phone": "",
-    "info": "Village Avenue, Okotoks, AB T1S 2N7",
+    "info": "Unit 4, 500 Village Lane, Okotoks, AB T1S 1Z6",
     "url": "where-to-buy.html?store=Okotoks%20Natural%20Foods",
-    "search": "okotoks natural foods village avenue, okotoks, ab t1s 2n7 okotoks ab t1s 2n7 t1s2n7 store"
+    "search": "okotoks natural foods okotoks unit 4, 500 village lane okotoks ab t1s 1z6 t1s1z6 store"
   },
   {
     "name": "Amaranth Foods - Enjoy Centre Market",
-    "address": "Riel Drive, St. Albert, AB T8N 3X4",
+    "address": "101 Riel Drive",
     "city": "St. Albert",
     "province": "AB",
     "postal": "T8N 3X4",
     "phone": "",
-    "info": "Riel Drive, St. Albert, AB T8N 3X4",
+    "info": "101 Riel Drive, St. Albert, AB T8N 3X4",
     "url": "where-to-buy.html?store=Amaranth%20Foods%20-%20Enjoy%20Centre%20Market",
-    "search": "amaranth foods - enjoy centre market riel drive, st. albert, ab t8n 3x4 st. albert ab t8n 3x4 t8n3x4 store"
+    "search": "amaranth foods - enjoy centre market st. albert 101 riel drive st. albert ab t8n 3x4 t8n3x4 store"
   }
 ];
