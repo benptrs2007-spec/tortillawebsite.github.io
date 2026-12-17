@@ -413,7 +413,7 @@
 
     header .nav-links .products-dropdown:hover > a,
     header .nav-links .products-dropdown:focus-within > a {
-        color: #b4782a !important;
+        color: #845a33 !important;
     }
 
     header .nav-links .products-dropdown:hover > a::after,
@@ -431,7 +431,7 @@
         font-weight: 700;
         letter-spacing: 0.08em;
         text-transform: uppercase;
-        color: #8f5a1c;
+        color: #744a26;
     }
 
     header .nav-links .products-menu ul {
@@ -464,7 +464,7 @@
 
     header .nav-links .products-menu a:hover,
     header .nav-links .products-menu a:focus-visible {
-        background: rgba(194, 135, 46, 0.12);
-        color: #a86a20 !important;
+        background: rgba(148, 101, 57, 0.12);
+        color: #684322 !important;
     }
 }

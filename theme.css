@@ -1,6 +1,6 @@
 /* ===== Brighter cream theme =====
    Keeps the same cream and rustic look, with lighter backgrounds,
-   warmer gold accents and more contrast on cards and buttons. */
+   warm brown accents and more contrast on cards and buttons. */
 
 :root {
     --bg-base: #fbf3e4;
@@ -10,8 +10,8 @@
     --text-main: #4a3b2c;
     --rustic-timber: #3b2a19;
     --rustic-bark: #6b4e2e;
-    --rustic-crust: #c9944a;
-    --rustic-wheat: #e3c48e;
+    --rustic-crust: #a67a4c;
+    --rustic-wheat: #dfc39b;
     --rustic-cream: #fff8ea;
     --rustic-linen: #fffdf7;
     --rustic-leaf: #7fa65e;
@@ -48,8 +48,8 @@ body {
 
     header .mobile-search:hover,
     header .hamburger:hover {
-        background: #fff6e6 !important;
-        border-color: #a36b22 !important;
+        background: #f8f1e7 !important;
+        border-color: #7e5733 !important;
     }
 
     header .hamburger span {
@@ -72,7 +72,7 @@ body {
     }
 
     header .nav-links a:hover {
-        color: #b4782a !important;
+        color: #845a33 !important;
     }
 
     header .dropdown-menu {
@@ -81,11 +81,11 @@ body {
     }
 
     header .dropdown-menu li a {
-        color: #8f5a1c !important;
+        color: #7d5330 !important;
     }
 
     header .dropdown-menu li a:hover {
-        color: #a86a20 !important;
+        color: #684322 !important;
     }
 
     /* Phone search sheet */
@@ -101,7 +101,7 @@ body {
 
     .search-row .search-icon,
     .search-cancel {
-        color: #a86c28 !important;
+        color: #80532d !important;
     }
 
     .search-row input {
@@ -121,7 +121,7 @@ body {
 
     .search-results a:hover,
     .search-results a:focus {
-        background: rgba(242, 196, 110, 0.18) !important;
+        background: rgba(180, 142, 98, 0.18) !important;
     }
 
     .search-empty {
@@ -144,7 +144,7 @@ body {
     }
 
     .hero h1 .cursive {
-        color: #bf8226 !important;
+        color: #95673a !important;
     }
 
     .hero-content p {
@@ -161,16 +161,16 @@ body {
     }
 
     .slide-dots button.active {
-        background: #c2872e !important;
+        background: #8a5c32 !important;
     }
 }
 
 .blob {
-    background: radial-gradient(circle, rgba(246, 186, 92, 0.20) 0%, rgba(246, 186, 92, 0) 70%) !important;
+    background: radial-gradient(circle, rgba(200, 162, 112, 0.18) 0%, rgba(200, 162, 112, 0) 70%) !important;
 }
 
 .blob-2 {
-    background: radial-gradient(circle, rgba(238, 150, 96, 0.16) 0%, rgba(238, 150, 96, 0) 70%) !important;
+    background: radial-gradient(circle, rgba(182, 138, 100, 0.14) 0%, rgba(182, 138, 100, 0) 70%) !important;
 }
 
 /* --- Brighter cards --- */
@@ -213,25 +213,25 @@ h1, h2, h3,
 }
 
 .cursive {
-    color: #bf8226 !important;
+    color: #95673a !important;
 }
 
 .spotlight-text .spotlight-tag {
-    background: rgba(215, 160, 70, 0.16);
-    color: #8f5a1c;
+    background: rgba(166, 126, 84, 0.16);
+    color: #744a26;
 }
 
-/* --- Buttons: warm amber instead of dark brown --- */
+/* --- Buttons: warm chestnut brown --- */
 .btn,
 .btn-details,
 .btn-submit,
 .add-to-cart-form button[type="submit"],
 .search-btn,
 .hero .cta-group .btn {
-    background: linear-gradient(180deg, #b57a2b 0%, #9a6220 100%) !important;
-    border: 1px solid #85521a !important;
+    background: linear-gradient(180deg, #7e5733 0%, #654423 100%) !important;
+    border: 1px solid #4f3318 !important;
     color: #fffdf7 !important;
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 4px 10px rgba(150, 98, 32, 0.28) !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.20), 0 4px 10px rgba(80, 52, 26, 0.28) !important;
 }
 
 .btn:hover,
@@ -240,22 +240,22 @@ h1, h2, h3,
 .add-to-cart-form button[type="submit"]:hover,
 .search-btn:hover,
 .hero .cta-group .btn:hover {
-    background: linear-gradient(180deg, #a36b22 0%, #845218 100%) !important;
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 7px 16px rgba(140, 90, 28, 0.34) !important;
+    background: linear-gradient(180deg, #6e4a2a 0%, #56381c 100%) !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.20), 0 7px 16px rgba(72, 46, 22, 0.34) !important;
 }
 
 .btn-secondary,
 .hero .cta-group .btn-secondary {
     background: #fffdf8 !important;
-    color: #7a4b1b !important;
-    border: 1px solid rgba(176, 122, 55, 0.55) !important;
-    box-shadow: 0 3px 10px rgba(150, 98, 32, 0.12) !important;
+    color: #6f4826 !important;
+    border: 1px solid rgba(122, 86, 50, 0.55) !important;
+    box-shadow: 0 3px 10px rgba(90, 62, 36, 0.12) !important;
 }
 
 .btn-secondary:hover,
 .hero .cta-group .btn-secondary:hover {
-    background: #fff6e6 !important;
-    border-color: #a36b22 !important;
+    background: #f7eddf !important;
+    border-color: #7e5733 !important;
 }
 
 .badge {
@@ -266,7 +266,7 @@ h1, h2, h3,
 
 /* --- Prices, store accents and small details --- */
 .price {
-    color: #b06e1f !important;
+    color: #855a33 !important;
 }
 
 .store-item {
@@ -276,17 +276,17 @@ h1, h2, h3,
 
 .store-item:hover {
     background: #fffdf8 !important;
-    border-color: #c2872e !important;
+    border-color: #946539 !important;
 }
 
 .store-item.highlight {
-    background: rgba(242, 196, 110, 0.20) !important;
-    border-color: #c2872e !important;
+    background: rgba(186, 150, 106, 0.20) !important;
+    border-color: #946539 !important;
 }
 
 .store-city,
 .store-phone {
-    color: #a86c28 !important;
+    color: #80532d !important;
 }
 
 .store-address {
@@ -294,15 +294,15 @@ h1, h2, h3,
 }
 
 .distance-tag {
-    color: #b4782a !important;
+    color: #845a33 !important;
 }
 
 .region-header::after {
-    color: #c2872e !important;
+    color: #8f6338 !important;
 }
 
 .region-accordion:hover {
-    border-color: rgba(194, 135, 46, 0.45) !important;
+    border-color: rgba(148, 101, 57, 0.45) !important;
 }
 
 .search-container > p {
@@ -320,7 +320,7 @@ h1, h2, h3,
 /* --- Footer: warm lighter brown instead of dark walnut --- */
 footer {
     background: linear-gradient(180deg, #8a6238 0%, #74502b 100%) !important;
-    border-top: 3px solid #e0b673 !important;
+    border-top: 3px solid #c9a878 !important;
     color: #fff7e8 !important;
 }
 
@@ -355,12 +355,12 @@ footer p {
 }
 
 ::-webkit-scrollbar-thumb {
-    background: #d3a765;
+    background: #c4a47c;
     border: 2px solid #fdf8ee;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: #b4782a;
+    background: #80532d;
 }
 
 /* --- Desktop-only parts: full-width header bar and hero card --- */
@@ -382,11 +382,11 @@ footer p {
     }
 
     header .nav-links a:hover {
-        color: #b4782a !important;
+        color: #845a33 !important;
     }
 
     header .nav-links a::after {
-        background-color: #c2872e !important;
+        background-color: #8f6338 !important;
     }
 
     header .dropdown-menu {
@@ -399,7 +399,7 @@ footer p {
     }
 
     header .dropdown-menu li a:hover {
-        color: #a86a20 !important;
+        color: #684322 !important;
     }
 
     header .desk-search {
