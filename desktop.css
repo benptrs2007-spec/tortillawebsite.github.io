@@ -238,6 +238,10 @@
         max-width: clamp(400px, 31vw, 600px) !important;
     }
 
+    .product-photo {
+        max-width: clamp(400px, 31vw, 600px) !important;
+    }
+
     .product-info h1 {
         font-size: clamp(56px, 4vw, 82px) !important;
     }
