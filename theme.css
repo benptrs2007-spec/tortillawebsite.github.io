@@ -128,14 +128,14 @@ body {
         color: #8a7458 !important;
     }
 
-    /* Sale banner: same brighter red as desktop */
+    /* Sale banner: navy blue, same as desktop */
     .promo-banner {
-        background: linear-gradient(90deg, #b0192a 0%, #e03a4f 50%, #b0192a 100%) !important;
-        border-bottom-color: rgba(255, 233, 220, 0.28) !important;
+        background: linear-gradient(180deg, #14315a 0%, #0a1d39 100%) !important;
+        border-bottom-color: rgba(255, 217, 138, 0.28) !important;
     }
 
     .promo-banner::before {
-        color: #ffe9dc !important;
+        color: #eef3fb !important;
     }
 
     /* Home page phone hero */
@@ -200,13 +200,14 @@ body {
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 18px 40px rgba(140, 95, 40, 0.16) !important;
 }
 
-/* --- Sale banner: brighter red --- */
+/* --- Sale banner: navy blue --- */
 .promo-banner {
-    background: linear-gradient(90deg, #b0192a, #e03a4f 50%, #b0192a) !important;
+    background: linear-gradient(90deg, #0d2444, #1b3d6e 50%, #0d2444) !important;
+    border-bottom-color: rgba(255, 217, 138, 0.28) !important;
 }
 
 .promo-banner span {
-    color: #ffe9dc !important;
+    color: #ffd98a !important;
 }
 
 /* --- Headings and script accents --- */
